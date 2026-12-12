@@ -574,7 +574,6 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
       <p>Ready to do relationships differently? Whether you're booking a session, workshop, or speaking engagement — we'd love to hear from you.</p>
       <div class="contact-info">
         <a href="mailto:info@theladyandthevoice.com">✉ info@theladyandthevoice.com</a>
-        <a href="tel:5105717999">☎ (510) 571-7999</a>
       </div>
     </div>
     <div class="contact-right">
@@ -909,7 +908,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
         <div class="info-row"><span>Format</span><span>Virtual or in-person</span></div>
         <div class="info-row"><span>Response Time</span><span>Within 24 hours</span></div>
         <div class="info-row"><span>Discovery Call</span><span>Available</span></div>
-        <div class="info-row"><span>Questions?</span><span>(510) 571-7999</span></div>
+        <div class="info-row"><span>Questions?</span><span><a href="mailto:info@theladyandthevoice.com" style="color:inherit">Email us</a></span></div>
       </div>
     </div>
   </div>
@@ -921,9 +920,8 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
       <h3>Request <em>Received!</em></h3>
       <p>Thank you! We've received your request for <strong id="success_details">your session</strong>. We'll confirm your appointment by email within 24 hours.</p>
       <p style="font-style:italic;color:var(--gold);font-family:var(--font-display);font-size:1.1rem">— Eileen & Armand</p>
-      <p style="font-size:.85rem;color:var(--brown-mid)">Need to reach us sooner? Send us a copy of your request:</p>
+      <p style="font-size:.85rem;color:var(--brown-mid)">Need to reach us sooner? Email us a copy of your request:</p>
       <a href="#" id="emailBookingLink" class="btn-primary" style="margin-top:.25rem">Email Booking Summary</a>
-      <a href="#" id="smsBookingLink" class="btn-outline" style="margin-top:.75rem">Text Booking Summary</a>
       <a href="#" class="btn-primary" data-close-success="true" onclick="goHome();return false;" style="margin-top:.5rem">Back to Home</a>
     </div>
   </div>
@@ -1396,20 +1394,6 @@ function buildBookingEmailHref(details){
   ].join('\r\n');
   return 'mailto:info@theladyandthevoice.com?cc='+encodeURIComponent(details.emailText)+'&subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
 }
-function buildBookingSmsHref(details){
-  var smsBody=[
-    'Booking request',
-    'Name: '+details.nameText,
-    'Email: '+details.emailText,
-    'Phone: '+details.phoneText,
-    'Booking For: '+details.forText,
-    'Service: '+details.serviceText,
-    'Date: '+details.dateText,
-    'Time: '+details.timeText,
-    'Notes: '+details.notesText
-  ].join('\n');
-  return 'sms:5105717999?&body='+encodeURIComponent(smsBody);
-}
 async function finalizeBooking(event){
   if(event) event.preventDefault();
   var details=collectBookingDetails();
@@ -1440,11 +1424,6 @@ async function finalizeBooking(event){
   var emailLink=document.getElementById('emailBookingLink');
   if(emailLink){
     emailLink.href=emailHref;
-  }
-
-  var smsLink=document.getElementById('smsBookingLink');
-  if(smsLink){
-    smsLink.href=buildBookingSmsHref(details);
   }
 
   var bookingForm=document.getElementById('bookingForm');

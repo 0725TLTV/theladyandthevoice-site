@@ -445,7 +445,6 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <a href="#" data-mobile-page="home" onclick="goHome();return false;">Home</a>
   <a href="#page-about" data-mobile-page="about">About Us</a>
   <a href="#page-services" data-mobile-page="services">Services</a>
-  <a href="#page-reviews" data-mobile-page="reviews">Reviews</a>
   <a href="#page-booking" data-mobile-page="booking">Book a Free Discovery Call</a>
 </div>
 
@@ -456,7 +455,6 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
     <li><a href="#" onclick="goHome();return false;" data-page="home">Home</a></li>
     <li><a href="#page-about" onclick="showPage('about')" data-page="about">About Us</a></li>
     <li><a href="#page-services" onclick="showPage('services')" data-page="services">Services</a></li>
-    <li><a href="#page-reviews" onclick="showPage('reviews')" data-page="reviews">Reviews</a></li>
   </ul>
   <a href="#" class="nav-cta" onclick="goBooking();return false;">Book a Free Discovery Call</a>
   <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" onclick="toggleMobile();return false;">&#9776;</button>
@@ -532,18 +530,6 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
     </div>
   </div>
 
-  <!-- REVIEWS PREVIEW -->
-  <div style="padding:5rem;background:var(--cream)" class="fade-in">
-    <div class="section-eyebrow"><span>What People Say</span></div>
-    <h2 class="display home-voices-title" style="margin-bottom:2.5rem">Voices of<em>Transformation</em></h2>
-    <div class="reviews-grid" style="grid-template-columns:repeat(3,1fr)">
-      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">This program completely changed how I communicate with my husband. We finally feel like we're on the same team.</p><div class="review-meta"><div class="review-avatar">MJ</div><div><div class="review-name">Maya Johnson</div><div class="review-tag">Couples Coaching</div></div></div></div>
-      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">Eileen and Armand have a gift for making you feel seen. The LUV framework is something I use every single day.</p><div class="review-meta"><div class="review-avatar">DW</div><div><div class="review-name">David Williams</div><div class="review-tag">Individual Coaching</div></div></div></div>
-      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">Our entire nonprofit team attended the workshop. The shift in how we communicate has been remarkable. Highly recommend.</p><div class="review-meta"><div class="review-avatar">KR</div><div><div class="review-name">Karen Reynolds</div><div class="review-tag">Group Workshop</div></div></div></div>
-    </div>
-    <div style="margin-top:2rem;text-align:center"><a href="#page-reviews" class="btn-outline" onclick="showPage('reviews')">Read All Reviews</a></div>
-  </div>
-
   <div class="letter-section fade-in">
     <div class="section-eyebrow" style="justify-content:center"><span>A Note From Us</span></div>
     <h2 class="display" style="text-align:center">Hey <em>Family,</em></h2>
@@ -584,61 +570,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice — Relational Awareness Coaches</div>
     <div class="footer-copy">L.U.V. Logically Speaking™ is a trademark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a></div>
-  </footer>
-</div>
-
-<!-- ═══════════════════════════════════
-     REVIEWS PAGE
-     ═══════════════════════════════════ -->
-<div class="page" id="page-reviews">
-  <div class="reviews-hero">
-    <div class="section-eyebrow" style="justify-content:center"><span>Testimonials</span></div>
-    <h2 class="display">Voices of<em>Transformation</em></h2>
-    <p>Real stories from real people whose relationships, teams, and lives have been changed through Relational Awareness.</p>
-  </div>
-
-  <div class="reviews-stats">
-    <div class="stat-card"><div class="stat-num">500+</div><div class="stat-label">Lives Impacted</div></div>
-    <div class="stat-card"><div class="stat-num">5.0</div><div class="stat-label">Average Rating</div></div>
-    <div class="stat-card"><div class="stat-num">12+</div><div class="stat-label">Years Coaching</div></div>
-    <div class="stat-card"><div class="stat-num">100%</div><div class="stat-label">Would Recommend</div></div>
-  </div>
-
-  <div class="featured-review">
-    <div class="featured-review-card">
-      <div class="feat-quote">This isn't just coaching — it's a life shift. Eileen and Armand don't just teach you tools, they model everything they preach. Our marriage is unrecognizable in the best way possible.</div>
-      <div class="feat-meta">
-        <div class="feat-avatar">TM</div>
-        <div class="feat-name">Tiffany & Marcus</div>
-        <div class="feat-stars">★★★★★</div>
-        <div class="feat-detail">Couples Coaching — Oakland, CA<br>6-month program participants</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="reviews-grid-section">
-    <div class="section-eyebrow"><span>All Reviews</span></div>
-    <h2 class="display" style="margin-bottom:1.5rem">What Our <em>Community</em> Says</h2>
-    <div class="reviews-filter">
-      <button class="filter-btn active" onclick="filterReviews('all',this)">All</button>
-      <button class="filter-btn" onclick="filterReviews('individual',this)">Individual Coaching</button>
-      <button class="filter-btn" onclick="filterReviews('couples',this)">Couples Coaching</button>
-      <button class="filter-btn" onclick="filterReviews('group',this)">Group Workshop</button>
-      <button class="filter-btn" onclick="filterReviews('luv',this)">L.U.V. Program</button>
-      <button class="filter-btn" onclick="filterReviews('speaking',this)">Speaking</button>
-    </div>
-    <div class="reviews-grid" id="reviewsGrid">
-      <!-- Reviews injected by JS -->
-    </div>
-  </div>
-
-  <div class="tagline-band"><h2><em>When you know better,</em><br><strong>you will connect better.</strong></h2></div>
-
-  <footer>
-    <div class="footer-logo">The <em>Lady</em> & The Voice</div>
-    <div class="footer-copy">L.U.V. Logically Speaking™ is a trademark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
+    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a></div>
   </footer>
 </div>
 
@@ -713,7 +645,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice</div>
     <div class="footer-copy">L.U.V. Logically Speaking™ is a trademark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
+    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
   </footer>
 </div>
 
@@ -832,7 +764,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice</div>
     <div class="footer-copy">L.U.V. Logically Speaking™ is a trademark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
+    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
   </footer>
 </div>
 
@@ -926,7 +858,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice</div>
     <div class="footer-copy">L.U.V. Logically Speaking™ is a trademark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a></div>
+    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a></div>
   </footer>
 </div>
 
@@ -1239,23 +1171,11 @@ async function handleContact(e){
 }
 
 // ─── REVIEWS DATA ───
-var allReviews=[
-  {cat:'couples',name:'Tiffany & Marcus B.',init:'TM',stars:5,text:"This program completely changed how we communicate. We went from constant arguments to actually hearing each other. Best investment we have ever made.",tag:'Couples Coaching'},
-  {cat:'individual',name:'David Williams',init:'DW',stars:5,text:"Eileen and Armand have a gift for making you feel seen. The LUV framework is something I use every single day -- at work, at home, everywhere.",tag:'Individual Coaching'},
-  {cat:'group',name:'Karen Reynolds',init:'KR',stars:5,text:"Our entire nonprofit team attended the workshop. The shift in how we communicate has been remarkable. We have become a more empathetic and effective organization.",tag:'Group Workshop'},
-  {cat:'luv',name:'Jasmine & Andre T.',init:'JA',stars:5,text:"The L.U.V. retreat weekend was life-changing. We came in barely speaking and left with a whole new language for our relationship.",tag:'L.U.V. Program'},
-  {cat:'individual',name:'Marcus Hall',init:'MH',stars:5,text:"I came in thinking I was a good communicator. I left realizing how much I was missing. Armand's coaching is honest, warm, and deeply practical.",tag:'Individual Coaching'},
-  {cat:'couples',name:'Priya & James',init:'PJ',stars:5,text:"We tried other couples therapy before this. Nothing clicked until we found Eileen and Armand. They understand culture, personality, and real life.",tag:'Couples Coaching'},
-  {cat:'speaking',name:'Renee Chambers',init:'RC',stars:5,text:"Armand was our keynote speaker at our annual gala. He held the entire room. People are still talking about it months later.",tag:'Speaking'},
-  {cat:'group',name:'Pastor David Knox',init:'DK',stars:5,text:"We brought them into our church for a relationship workshop. Our congregation walked away transformed. Already booking them again.",tag:'Group Workshop'},
-  {cat:'luv',name:'Simone Washington',init:'SW',stars:5,text:"The 6-week group series was exactly what I needed. I am more self-aware, more patient, and my relationships have deepened across the board.",tag:'L.U.V. Program'},
-  {cat:'individual',name:'Terrence J.',init:'TJ',stars:5,text:"I am a CEO used to being direct and fast. Armand helped me see how that was landing with my team. Complete game changer for my leadership.",tag:'Individual Coaching'},
-  {cat:'couples',name:'Michelle & Ray P.',init:'MR',stars:5,text:"Six months of couples coaching and our marriage feels brand new. Not perfect -- but real and connected in a way it has not been in years.",tag:'Couples Coaching'},
-  {cat:'speaking',name:'Vanessa Torres',init:'VT',stars:5,text:"I booked The Lady and The Voice for our women's empowerment conference. They were everything -- professional, powerful, personal. Will book again.",tag:'Speaking'},
-];
+var allReviews=[];
 
 function renderReviews(cat){
   var grid=document.getElementById('reviewsGrid');
+  if(!grid) return;
   if(!grid) return;
   var filtered=(cat==='all')?allReviews:allReviews.filter(function(r){return r.cat===cat;});
   var html=filtered.map(function(r){

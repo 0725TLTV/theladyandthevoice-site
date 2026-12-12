@@ -477,6 +477,27 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
 }
 .about-photo{background-position:72% 50%!important}
 .about-hero-photo{background-size:auto 128%!important;background-position:68% 92%!important}
+.nav-app{color:var(--gold)!important}
+.app-feature{background:var(--charcoal);padding:6rem 5rem;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:4rem;align-items:center}
+.app-feature .section-eyebrow span{color:var(--gold)}
+.app-feature h2.display{color:var(--warm-white);margin-bottom:1.5rem}
+.app-feature h2.display em{color:var(--gold-light)}
+.app-lead{color:var(--gold-pale);font-size:1.05rem;line-height:1.8;font-weight:300;max-width:34rem;margin-bottom:1.5rem}
+.app-points{list-style:none;padding:0;margin:0 0 1.75rem;display:flex;flex-direction:column;gap:.75rem;max-width:34rem}
+.app-points li{color:var(--brown-light);font-size:.95rem;line-height:1.6;font-weight:300;padding-left:1.4rem;position:relative}
+.app-points li::before{content:'•';position:absolute;left:0;color:var(--gold);font-size:1.1rem;line-height:1.4}
+.app-motto{font-family:var(--font-display);font-style:italic;font-size:1.35rem;color:var(--gold-light);margin-bottom:1.75rem}
+.app-actions{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap}
+.app-note{font-size:.8rem;color:var(--brown-light);font-weight:300}
+.app-phone-wrap{display:flex;justify-content:center}
+.app-phone{width:min(270px,70vw);padding:10px;background:#0b0907;border:1px solid rgba(212,172,110,.35);border-radius:38px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.app-phone img{display:block;width:100%;height:auto;border-radius:28px}
+.app-tie{font-size:.9rem;color:var(--brown-mid);margin:1rem 0 0;font-weight:300}
+.app-tie a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){
+  .app-feature{grid-template-columns:1fr;padding:4rem 1.5rem;gap:2.5rem;text-align:left}
+  .app-phone{width:min(240px,64vw)}
+}
 </style>
 </head>
 <body>
@@ -490,6 +511,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <a href="#page-about" data-mobile-page="about">About Us</a>
   <a href="#page-services" data-mobile-page="services">Services</a>
   <a href="#page-reviews" data-mobile-page="reviews">Reviews</a>
+  <a href="https://app.luvlogicallyspeaking.com/" target="_blank" rel="noopener">The L.U.V. App ↗</a>
   <a href="#page-booking" data-mobile-page="booking">Book a Free Discovery Call</a>
 </div>
 
@@ -501,6 +523,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
     <li><a href="#page-about" onclick="showPage('about')" data-page="about">About Us</a></li>
     <li><a href="#page-services" onclick="showPage('services')" data-page="services">Services</a></li>
     <li><a href="#page-reviews" onclick="showPage('reviews')" data-page="reviews">Reviews</a></li>
+    <li><a href="https://app.luvlogicallyspeaking.com/" target="_blank" rel="noopener" class="nav-app">The App ↗</a></li>
   </ul>
   <a href="#" class="nav-cta" onclick="goBooking();return false;">Book a Free Discovery Call</a>
   <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" onclick="toggleMobile();return false;">&#9776;</button>
@@ -579,6 +602,28 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
       <a href="#page-services" class="service-card" onclick="showPage('services')"><div class="service-num">06</div><h3>Community Programs</h3><p>Dedicated programs for youth, families, and communities.</p></a>
     </div>
   </div>
+
+  <!-- APP FEATURE -->
+  <section class="app-feature fade-in" id="the-app">
+    <div class="app-feature-text">
+      <div class="section-eyebrow"><span>The L.U.V. App</span></div>
+      <h2 class="display">Take L.U.V. <em>with you.</em></h2>
+      <p class="app-lead">Our L.U.V. Logically Speaking® app brings Listen, Understand, Validate into your pocket. It's a Relational Awareness system that helps you understand yourself, understand others, and choose how to show up in the moment.</p>
+      <ul class="app-points">
+        <li>Discover your colors and how you show up with family, at work, and as you grow</li>
+        <li>Daily questions and practices to keep your relationships intentional</li>
+        <li>Help finding the right words when a conversation gets hard</li>
+      </ul>
+      <p class="app-motto">Stay yourself. Change your approach.</p>
+      <div class="app-actions">
+        <a href="https://app.luvlogicallyspeaking.com/" class="btn-primary" target="_blank" rel="noopener">Try the App Free</a>
+        <span class="app-note">Works right in your phone's browser. No download needed.</span>
+      </div>
+    </div>
+    <div class="app-phone-wrap">
+      <div class="app-phone"><img src="assets/luv-app.jpg" width="390" height="844" alt="The L.U.V. Logically Speaking app welcome screen: What does this moment need from me?" loading="lazy"></div>
+    </div>
+  </section>
 
   <!-- REVIEWS PREVIEW -->
   <div style="padding:5rem;background:var(--cream)" class="fade-in">
@@ -833,6 +878,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
         <h3>L.U.V. Logically Speaking™ Experience</h3>
         <p>The flagship Relational Awareness program, a transformative experience built around three foundational pillars: Listen, Understand, and Validate. Available as workshops, weekend retreats, and ongoing 6-week group series.</p>
         <div class="service-includes"><h4>Program Highlights</h4><ul><li>Compatibility type & communication style profiles</li><li>The L.U.V. relational awareness framework</li><li>Live practice sessions with real-world scenarios</li></ul></div>
+        <p class="app-tie">Keep practicing between sessions with the <a href="https://app.luvlogicallyspeaking.com/" target="_blank" rel="noopener">L.U.V. Logically Speaking® app</a>. It's free to try.</p>
         <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Retreats & series pricing varies</div><a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Learn More</a></div>
       </div>
     </div>

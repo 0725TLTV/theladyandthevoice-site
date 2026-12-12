@@ -433,6 +433,15 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   .success-card{padding:2rem 1.25rem}
   .cal-day{font-size:.76rem}
 }
+.review-text{white-space:pre-line}
+.review-text.clamped{display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden}
+.review-more{align-self:flex-start;background:none;border:none;padding:0;font-family:var(--font-body);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--gold);cursor:pointer}
+.review-more:hover{color:var(--brown)}
+.review-source{text-align:center;font-size:.85rem;color:var(--brown-mid);margin-top:1.5rem}
+.review-source strong{color:var(--gold);font-weight:500}
+.review-ctas{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:3rem}
+.reviews-stats.three{grid-template-columns:repeat(3,1fr)}
+@media(max-width:600px){.reviews-stats.three{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -445,6 +454,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <a href="#" data-mobile-page="home" onclick="goHome();return false;">Home</a>
   <a href="#page-about" data-mobile-page="about">About Us</a>
   <a href="#page-services" data-mobile-page="services">Services</a>
+  <a href="#page-reviews" data-mobile-page="reviews">Reviews</a>
   <a href="#page-booking" data-mobile-page="booking">Book a Free Discovery Call</a>
 </div>
 
@@ -455,6 +465,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
     <li><a href="#" onclick="goHome();return false;" data-page="home">Home</a></li>
     <li><a href="#page-about" onclick="showPage('about')" data-page="about">About Us</a></li>
     <li><a href="#page-services" onclick="showPage('services')" data-page="services">Services</a></li>
+    <li><a href="#page-reviews" onclick="showPage('reviews')" data-page="reviews">Reviews</a></li>
   </ul>
   <a href="#" class="nav-cta" onclick="goBooking();return false;">Book a Free Discovery Call</a>
   <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" onclick="toggleMobile();return false;">&#9776;</button>
@@ -530,6 +541,19 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
     </div>
   </div>
 
+  <!-- REVIEWS PREVIEW -->
+  <div style="padding:5rem;background:var(--cream)" class="fade-in">
+    <div class="section-eyebrow"><span>What People Say</span></div>
+    <h2 class="display home-voices-title" style="margin-bottom:2.5rem">Voices of <em>Transformation</em></h2>
+    <div class="reviews-grid" style="grid-template-columns:repeat(3,1fr)">
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">It was engaging, it was funny, and it never once felt like a lecture. … Our family dynamics have actually shifted since that day.</p><div class="review-meta"><div class="review-avatar">T</div><div><div class="review-name">Ty J.</div><div class="review-tag">Family Session</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">Their program helped me and my partner get right to the root of some of the challenges we were facing.</p><div class="review-meta"><div class="review-avatar">T</div><div><div class="review-name">Tanishia H.</div><div class="review-tag">Couples Coaching</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">The night was filled with laughter, fun and insightful ways to show our partners love as well as insight into how we show up as individuals in relationships.</p><div class="review-meta"><div class="review-avatar">A</div><div><div class="review-name">Alexis L.</div><div class="review-tag">Couples Game Night</div></div></div></div>
+    </div>
+    <p class="review-source"><strong>★ 5.0</strong> from 12 reviews on Google</p>
+    <div style="margin-top:1.5rem;text-align:center"><a href="#page-reviews" class="btn-outline" onclick="showPage('reviews')">Read All Reviews</a></div>
+  </div>
+
   <div class="letter-section fade-in">
     <div class="section-eyebrow" style="justify-content:center"><span>A Note From Us</span></div>
     <h2 class="display" style="text-align:center">Hey <em>Family,</em></h2>
@@ -570,7 +594,56 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice — Relational Awareness Coaches</div>
     <div class="footer-copy">L.U.V. Logically Speaking™ is a trademark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a></div>
+    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a></div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════════
+     REVIEWS PAGE
+     ═══════════════════════════════════ -->
+<div class="page" id="page-reviews">
+  <div class="reviews-hero">
+    <div class="section-eyebrow" style="justify-content:center"><span>Testimonials</span></div>
+    <h2 class="display">Voices of <em>Transformation</em></h2>
+    <p>Real reviews from the families, couples, students and organizations we've worked with — shared on Google.</p>
+  </div>
+
+  <div class="reviews-stats three">
+    <div class="stat-card"><div class="stat-num">5.0</div><div class="stat-label">Google Rating</div></div>
+    <div class="stat-card"><div class="stat-num">12</div><div class="stat-label">Google Reviews</div></div>
+    <div class="stat-card"><div class="stat-num">12 of 12</div><div class="stat-label">Five-Star Reviews</div></div>
+  </div>
+
+  <div class="featured-review">
+    <div class="featured-review-card">
+      <div class="feat-quote">Our family dynamics have actually shifted since that day. There's more understanding between us, more strength, and a real sense of security and love that wasn't there in the same way before.</div>
+      <div class="feat-meta">
+        <div class="feat-avatar">TJ</div>
+        <div class="feat-name">Ty J.</div>
+        <div class="feat-stars">★★★★★</div>
+        <div class="feat-detail">Family session at home<br>Husband, teens and grandparents</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reviews-grid-section">
+    <div class="section-eyebrow"><span>All Reviews</span></div>
+    <h2 class="display" style="margin-bottom:2.5rem">What Our <em>Community</em> Says</h2>
+    <div class="reviews-grid" id="reviewsGrid">
+      <!-- Reviews injected by JS -->
+    </div>
+    <div class="review-ctas">
+      <a href="https://g.page/r/CeQmPiFPLNPwEAE" class="btn-outline" target="_blank" rel="noopener">See Our Reviews on Google</a>
+      <a href="https://g.page/r/CeQmPiFPLNPwEAE/review" class="btn-primary" target="_blank" rel="noopener">Worked With Us? Leave a Review</a>
+    </div>
+  </div>
+
+  <div class="tagline-band"><h2><em>When you know better,</em><br><strong>you will connect better.</strong></h2></div>
+
+  <footer>
+    <div class="footer-logo">The <em>Lady</em> & The Voice</div>
+    <div class="footer-copy">L.U.V. Logically Speaking™ is a trademark of The Lady and The Voice, LLC. All rights reserved.</div>
+    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
   </footer>
 </div>
 
@@ -645,7 +718,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice</div>
     <div class="footer-copy">L.U.V. Logically Speaking™ is a trademark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
+    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
   </footer>
 </div>
 
@@ -764,7 +837,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice</div>
     <div class="footer-copy">L.U.V. Logically Speaking™ is a trademark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
+    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
   </footer>
 </div>
 
@@ -858,7 +931,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice</div>
     <div class="footer-copy">L.U.V. Logically Speaking™ is a trademark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a></div>
+    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a></div>
   </footer>
 </div>
 
@@ -1171,29 +1244,30 @@ async function handleContact(e){
 }
 
 // ─── REVIEWS DATA ───
-var allReviews=[];
+var allReviews=[{"name": "Ty J.", "tag": "Family Session", "text": "We had the pleasure of The Lady and The Voice come to our home a few weeks ago and I purposely waited to write this, because I wanted to see if we'd still feel the same after the excitement wore off. We do, and honestly it's more than that.\n\nMy whole family was there. My husband, our kids and my parents. Our kids were hesitant going in. They're teenagers and they've had a lot of people brought into their lives lately, so it was another \"why do we have to do this.\" Within minutes that was gone. It was engaging, it was funny, and it never once felt like a lecture. Every person in that room participated.\n\nWhat surprised me most is that it wasn't just a fun evening. Our family dynamics have actually shifted since that day. There's more understanding between us, more strength, and a real sense of security and love that wasn't there in the same way before. From one short visit.\n\nThe other thing worth saying is that this is genuinely for everybody. It doesn't matter what you look like or what you have. That's rare, and they mean it.\n\nIf you're on the fence, do it. We're so grateful they came."}, {"name": "Tanishia H.", "tag": "Couples Coaching", "text": "I began working with Armand and Eileen just a few months ago, seeking guidance to help strengthen my relationship with my current partner. What I found in their groundbreaking program, Luv Logically Speaking, went far beyond my expectations.\n\nFrom the start, they created a space that felt safe, supportive, and deeply insightful. Their program helped me and my partner get right to the root of some of the challenges we were facing. Instead of getting stuck in the surface-level symptoms, they helped us uncover the underlying dynamics at play—especially how each of our personalities shows up in the relationship and impacts the other.\n\nEileen, in particular, has been an incredible source of compassion and strength throughout this journey. She is not only deeply empathetic, but also incredibly personable and relatable. As a woman, I felt genuinely seen and heard by her in a way that’s rare. She has a special gift for connecting with women and helping them tap into their own voice and power within a relationship. Her warmth, wisdom, and intuition shine through in every session, making it easy to open up and feel supported without judgment. I was given homework exercises that truly opened me up to my core and exposed “shadow” areas that still needed attention and nurturing.\n\nI was blown away by the practical, yet powerful tools and insights they shared—simple steps that my partner and I could immediately implement. Since our session, we’ve been more intentional about our date nights, how we check in with each other, and how we manage and appreciate our differences. It’s shifted the energy between us in such a positive way.\n\nThis program has not only helped my relationship, but it’s also helped me grow personally and reframe how I approach all of my relationships—both personal and professional. Armand and Eileen are doing something truly special with Luv Logically Speaking, and I believe their work has the power to save marriages, restore connection, and help couples thrive.\n\nWhether you’re in a tough season or just want to deepen the bond with your partner, I can’t recommend these two enough for anyone who is ready to create a more authentic sense of self and stronger relationship."}, {"name": "Alexis L.", "tag": "Couples Game Night", "text": "Eileen and Armand did an amazing job working the room at a couples game night I attended. The night was filled with laughter, fun and insightful ways to show our partners love as well as insight into how we show up as individuals in relationships. I would definitely recommend them for your next night of creative fun."}, {"name": "Sequoia B.", "tag": "Individual Session", "text": "The personalized session recap I received from The Lady & The Voice was incredibly thoughtful and deeply insightful. It captured not just what we discussed during the session, but also the emotional undercurrents and personal themes that are shaping my current journey. From the personality color insights to the reflection on values and relationships, it felt like a mirror that helped me see myself more clearly—and a map that gently guided me toward greater alignment.\n\nThis wasn’t just a recap—it was a powerful tool for ongoing growth and reflection. I’m grateful for the care, clarity, and depth that went into this. If you’re looking for meaningful perspective and guidance in your personal and professional journey, I can’t recommend LUV Logically Speaking enough."}, {"name": "Chelia G.", "tag": "Family Experience", "text": "The LUV logically speaking experience was an exceptional experience for my family and me. It provided us with valuable tools and fostered a sense of accountability in our relationships. It also helped us discern and enhance our mutual understanding."}, {"name": "Audrey S.", "tag": "Student Workshop", "text": "Amazing, Amazing and Amazing!! ☺️\n\nI’ve been honored to have my students be a part of their workshop and they all absolutely loved it!! They requested for them to come back and requested a longer session next time!\n\nThe way they pour into and speak life into the children is beautiful to experience!!  You most definitely have to check them out!!   💜"}, {"name": "Cameron W.", "tag": "Workshop", "text": "Armand and Eileen are doing amazing work! Their LUV Logically Speaking workshop is amazing. The way they break down the relationships with ourselves and those around us has given me a different outlook on life. It has made things much easier.\n\nI will definitely be taking more sessions with them. I recommend these sessions for groups, organizations and families looking to strengthen their relationships."}, {"name": "Traci T.", "tag": "Seminar", "text": "The work That Armand and Eileen are doing through their LUV Logically Speaking seminar is poignant, progressive, and necessary in these times where self work and life coaching Is in demand.\n\nI also highly recommend utilizing these sessions in group settings, like work and even family.\n\nI’m excited to see what else they come up with in the future, and I look forward to taking taking sessions in the near future again!"}, {"name": "Alesia B.", "tag": "Group Experience", "text": "Armand and Eileen are amazing. We truly enjoyed the experience along with the group. Now we have some new tools that will enhance our life long relationship and marriage. Thank you so much."}, {"name": "Kiilanda", "tag": "Google Review", "text": "The Lady and The Voice are PHENOMENAL! They really embody what they preach and they are a great example in how we should learn to lead with love with the ones that we love. Great people."}, {"name": "Nanette B.", "tag": "Couples Workshop", "text": "Awesome Couples Work Shop!!! Highly recommended 😘"}, {"name": "Lisa L.", "tag": "Couples Workshop", "text": "Good fun. Learning more about the one you love."}];
 
+function escapeHtml(t){return String(t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function renderReviews(cat){
   var grid=document.getElementById('reviewsGrid');
   if(!grid) return;
-  if(!grid) return;
-  var filtered=(cat==='all')?allReviews:allReviews.filter(function(r){return r.cat===cat;});
-  var html=filtered.map(function(r){
-    var stars='';
-    for(var i=0;i<r.stars;i++) stars+='\u2605';
+  grid.innerHTML=allReviews.map(function(r,i){
+    var long=r.text.length>420;
     return '<div class="review-card">'
-      +'<div class="review-stars">'+stars+'</div>'
-      +'<p class="review-text">'+r.text+'</p>'
+      +'<div class="review-stars">★★★★★</div>'
+      +'<p class="review-text'+(long?' clamped':'')+'" id="rv'+i+'">'+escapeHtml(r.text)+'</p>'
+      +(long?'<button type="button" class="review-more" onclick="toggleReview('+i+',this)">Read more</button>':'')
       +'<div class="review-meta">'
-        +'<div class="review-avatar">'+r.init+'</div>'
-        +'<div><div class="review-name">'+r.name+'</div><div class="review-tag">'+r.tag+'</div></div>'
-        +'<div class="review-tag-badge">'+r.tag+'</div>'
-      +'</div>'
-    +'</div>';
+        +'<div class="review-avatar">'+escapeHtml(r.name.charAt(0))+'</div>'
+        +'<div><div class="review-name">'+escapeHtml(r.name)+'</div><div class="review-tag">'+escapeHtml(r.tag)+'</div></div>'
+        +'<div class="review-tag-badge">Google</div>'
+      +'</div></div>';
   }).join('');
-  grid.innerHTML=html;
 }
-
+function toggleReview(i,btn){
+  var el=document.getElementById('rv'+i);
+  var open=el.classList.toggle('clamped');
+  btn.textContent=open?'Read more':'Show less';
+}
 function filterReviews(cat,btn){
   document.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active');});
   btn.classList.add('active');

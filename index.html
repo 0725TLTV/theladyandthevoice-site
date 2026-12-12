@@ -125,7 +125,7 @@ h2.display em{font-style:italic;color:var(--gold)}
 
 /* HOME — PREVIEW ABOUT */
 .home-about{display:grid;grid-template-columns:1.1fr 1fr;gap:5rem;align-items:center;padding:6rem 5rem}
-.about-photo{width:100%;aspect-ratio:3/4;background-image:url('https://images.squarespace-cdn.com/content/v1/67ed906636f2ec358a8e19f7/aff1d20b-6fd4-4b18-9627-786879b2cafd/Screenshot_20250326_111403_Photos.jpg');background-size:cover;background-position:center;border-radius:4px}
+.about-photo{width:100%;aspect-ratio:3/4;background-image:url('assets/eileen-armand-laughing.jpg');background-size:cover;background-position:center;border-radius:4px}
 .about-photo-wrap{position:relative;width:min(100%,32rem);margin-inline:auto}
 .about-frame{position:absolute;top:-16px;left:-16px;right:16px;bottom:16px;border:1px solid var(--gold-light);border-radius:4px;z-index:-1;opacity:.5}
 .about-awards-badge{position:absolute;bottom:-1.5rem;right:-1.5rem;background:var(--charcoal);padding:1.25rem 1.5rem;border-radius:4px;display:block;text-decoration:none;cursor:pointer}
@@ -192,7 +192,7 @@ h2.display em{font-style:italic;color:var(--gold)}
    ABOUT PAGE
    ============================================================ */
 .about-hero{padding:10rem 5rem 5rem;background:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
-.about-hero-photo{width:100%;aspect-ratio:4/5;background-image:url('https://images.squarespace-cdn.com/content/v1/67ed906636f2ec358a8e19f7/aff1d20b-6fd4-4b18-9627-786879b2cafd/Screenshot_20250326_111403_Photos.jpg');background-size:cover;background-position:center;border-radius:4px;position:relative;margin-inline:auto}
+.about-hero-photo{width:100%;aspect-ratio:4/5;background-image:url('assets/eileen-armand-laughing.jpg');background-size:cover;background-position:center;border-radius:4px;position:relative;margin-inline:auto}
 .about-hero-photo::after{content:'';position:absolute;inset:-12px -12px 12px 12px;border:1px solid var(--gold-light);border-radius:4px;z-index:-1;opacity:.5}
 .about-hero-text{}
 .about-big-quote{font-family:var(--font-display);font-size:clamp(1.4rem,2vw,1.9rem);font-style:italic;color:var(--charcoal);line-height:1.45;margin:1.5rem 0 2rem;padding-left:1.5rem;border-left:2px solid var(--gold)}
@@ -475,6 +475,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   .hero-photo-wrap{justify-self:center;max-width:min(26rem,86vw);margin:0 auto 3.5rem;order:2}
   .hero-photo-wrap::after{inset:-10px 10px 10px -10px}
 }
+.about-photo,.about-hero-photo{background-position:72% 50%!important}
 </style>
 </head>
 <body>
@@ -549,7 +550,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
 
   <div class="home-about fade-in">
     <div class="about-photo-wrap">
-      <div class="about-photo"></div>
+      <div class="about-photo" role="img" aria-label="Eileen and Armand laughing together in Empower Couple shirts"></div>
       <div class="about-frame"></div>
       <a href="#page-about" class="about-awards-badge" onclick="goAwards();return false;"><div class="award-num">8+</div><div class="award-label">Awards & Recognitions</div></a>
     </div>
@@ -695,7 +696,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
       <p class="about-body" style="margin-bottom:1.5rem">Eileen and Armand — known as The Lady and The Voice — are Relational Awareness Coaches and an Empower Couple committed to helping individuals, couples, and communities build deeper, healthier relationships.</p>
       <a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Work With Us</a>
     </div>
-    <div><div class="about-hero-photo"></div></div>
+    <div><div class="about-hero-photo" role="img" aria-label="Eileen and Armand laughing together in Empower Couple shirts"></div></div>
   </div>
 
   <div class="about-story">

@@ -506,6 +506,13 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
 .field-invalid{border-color:#A3341F!important;box-shadow:0 0 0 2px rgba(163,52,31,.15)}
 img.celeb-photo{display:block;object-fit:cover;object-position:center;height:auto}
 @media(max-width:640px){.footer-links a{display:inline-block;padding:.6rem .4rem;font-size:.78rem}}
+.price-tag small{font-family:var(--font-body);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--brown-mid)}
+.price-list{list-style:none;margin:0;padding:0;flex-basis:100%;width:100%;align-self:stretch;order:2;border-top:.5px solid var(--border)}
+.price-list li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:.5px solid var(--border);font-size:.85rem;color:var(--brown-mid);font-weight:300}
+.price-list li span:last-child{color:var(--charcoal);font-weight:500;white-space:nowrap;text-align:right}
+.service-price .btn-primary{order:3}
+.price-footnote{font-size:.8rem;color:var(--brown-mid);text-align:center;max-width:46rem;margin:2rem auto 0;font-weight:300}
+@media(max-width:640px){.price-list li{flex-direction:column;gap:.15rem}.price-list li span:last-child{text-align:left;white-space:normal}}
 </style>
 </head>
 <body>
@@ -856,7 +863,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <p>One-on-one sessions to help you understand your personal communication style, triggers, and relational patterns. Discover how your personality type impacts every relationship in your life, and learn to show up with greater intention and clarity.</p>
         <p>Ideal for professionals navigating workplace dynamics, individuals rebuilding after loss or conflict, or anyone ready to deepen their self-awareness.</p>
         <div class="service-includes"><h4>What's Included</h4><ul><li>Personality & communication style assessment</li><li>4 or 8 private coaching sessions (60 min each)</li><li>Personalized relational awareness action plan</li><li>Email support between sessions</li><li>Access to the L.U.V. Logically Speaking® workbook</li></ul></div>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Packages available</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Book Now</a></div>
+        <div class="service-price"><div class="price-tag"><small>Starting at</small> $200 <small>/ session</small></div><ul class="price-list"><li><span>Single session (60 min)</span><span>$200</span></li><li><span>4-session package</span><span>$720</span></li><li><span>8-session package</span><span>$1,360</span></li></ul><a href="/book" class="btn-primary" onclick="showPage('booking')">Book Now</a></div>
       </div>
     </div>
 
@@ -866,7 +873,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <h3>Couples Coaching</h3>
         <p>Navigate communication, conflict, and connection together. Learn the tools to move from confusion to deeper understanding, and from reaction to intentional response. Whether you're rebuilding trust or deepening an already strong bond, this program meets you where you are.</p>
         <div class="service-includes"><h4>What's Included</h4><ul><li>Joint & individual personality assessments</li><li>6 or 12 couples sessions (75 min each)</li><li>Conflict resolution and communication tools</li><li>Chemistry, Compatibility & Connection framework</li><li>Optional check-in sessions between milestones</li></ul></div>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Monthly packages available</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Book Now</a></div>
+        <div class="service-price"><div class="price-tag"><small>Starting at</small> $275 <small>/ session</small></div><ul class="price-list"><li><span>Single session (75 min)</span><span>$275</span></li><li><span>4-session package</span><span>$990</span></li><li><span>8-session package</span><span>$1,870</span></li></ul><a href="/book" class="btn-primary" onclick="showPage('booking')">Book Now</a></div>
       </div>
     </div>
 
@@ -876,7 +883,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <h3>Group Workshops</h3>
         <p>Interactive Relational Awareness workshops for corporate teams, nonprofits, faith communities, and youth organizations. Practical, powerful, and engaging, designed to shift the culture of how a group communicates and connects.</p>
         <div class="service-includes"><h4>Workshop Formats</h4><ul><li>Half-day workshop (3–4 hours)</li><li>Full-day intensive (6–8 hours)</li><li>Multi-session series (4–6 weeks)</li><li>Virtual and in-person options available</li><li>Custom curriculum for your organization's needs</li></ul></div>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Based on group size & format</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Request a Quote</a></div>
+        <div class="service-price"><div class="price-tag"><small>Starting at</small> $1,500</div><ul class="price-list"><li><span>Schools, churches & nonprofits</span><span>from $1,500</span></li><li><span>Company half-day workshop</span><span>from $2,500</span></li><li><span>Company full-day intensive</span><span>from $4,500</span></li></ul><a href="/book" class="btn-primary" onclick="showPage('booking')">Request a Quote</a></div>
       </div>
     </div>
 
@@ -887,7 +894,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <p>The flagship Relational Awareness program, a transformative experience built around three foundational pillars: Listen, Understand, and Validate. Available as workshops, weekend retreats, and ongoing 6-week group series.</p>
         <div class="service-includes"><h4>Program Highlights</h4><ul><li>Compatibility type & communication style profiles</li><li>The L.U.V. relational awareness framework</li><li>Live practice sessions with real-world scenarios</li></ul></div>
         <p class="app-tie">Keep practicing between sessions with the <a href="https://app.luvlogicallyspeaking.com/" target="_blank" rel="noopener">L.U.V. Logically Speaking® app</a>. It's free to try.</p>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Retreats & series pricing varies</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Learn More</a></div>
+        <div class="service-price"><div class="price-tag"><small>Starting at</small> $75</div><ul class="price-list"><li><span>L.U.V. Live group night</span><span>from $75 per couple</span></li><li><span>Private L.U.V. session, couple or family (up to 2 hrs, in your home or virtual)</span><span>from $395</span></li><li><span>6-week group series</span><span>$299 per person · $499 per couple</span></li><li><span>Weekend retreat (lodging separate)</span><span>from $795 per couple</span></li></ul><a href="/book" class="btn-primary" onclick="showPage('booking')">Book This Experience</a></div>
       </div>
     </div>
 
@@ -897,7 +904,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <h3>Speaking Services</h3>
         <p>Eileen and Armand are dynamic keynote speakers and emcees who bring energy, authenticity, and actionable insight to every stage. From corporate conferences to community galas, they captivate and inspire audiences of every size.</p>
         <div class="service-includes"><h4>Available For</h4><ul><li>Keynote presentations (30–90 min)</li><li>Conference panels and fireside chats</li><li>Corporate events and leadership summits</li><li>Community galas and award ceremonies</li><li>Youth programs and school events</li></ul></div>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Inquire Now</a></div>
+        <div class="service-price"><div class="price-tag"><small>Starting at</small> $1,500</div><ul class="price-list"><li><span>Nonprofit & community events</span><span>from $1,500</span></li><li><span>Event host / emcee</span><span>from $2,000</span></li><li><span>Keynote presentation</span><span>from $3,500</span></li></ul><a href="/book" class="btn-primary" onclick="showPage('booking')">Inquire Now</a></div>
       </div>
     </div>
 
@@ -907,9 +914,10 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <h3>Community Programs</h3>
         <p>Dedicated programs for youth, families, and underserved communities. Because healthy relationships are for everyone, everywhere, and Relational Awareness shouldn't be a luxury reserved for the few.</p>
         <div class="service-includes"><h4>Focus Areas</h4><ul><li>Youth relationship education (ages 13–24)</li><li>Family dynamics and parenting communication</li><li>Reentry and transitional support programs</li><li>Faith community relationship workshops</li><li>Nonprofit and social service partner programs</li></ul></div>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Nonprofit partnerships welcome</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Partner With Us</a></div>
+        <div class="service-price"><div class="price-tag">Custom Pricing</div><div class="price-note">Sponsorships & nonprofit partnerships welcome</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Partner With Us</a></div>
       </div>
     </div>
+    <p class="price-footnote">Prices are starting points and may vary with group size, location and travel. Not sure what fits? Start with a <a href="/book" onclick="showPage('booking')">free 20-minute discovery call</a>.</p>
   </div>
 
   <div class="process-section">
@@ -952,10 +960,10 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
           <label for="booking_service_select">Service</label>
           <select id="booking_service_select" name="service">
             <option value="Free Discovery Call">Free Discovery Call (Free, 20 min)</option>
-            <option value="Individual Coaching">Individual Coaching (Contact for Booking)</option>
-            <option value="Couples Coaching">Couples Coaching (Contact for Booking)</option>
-            <option value="Group Workshop">Group Workshop (Contact for Booking)</option>
-            <option value="L.U.V. Logically Speaking®">L.U.V. Logically Speaking® (Contact for Booking)</option>
+            <option value="Individual Coaching">Individual Coaching (from $200)</option>
+            <option value="Couples Coaching">Couples Coaching (from $275)</option>
+            <option value="Group Workshop">Group Workshop (from $1,500)</option>
+            <option value="L.U.V. Logically Speaking®">L.U.V. Logically Speaking® Experience (from $75)</option>
           </select>
         </div>
         <div class="form-group">

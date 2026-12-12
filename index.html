@@ -462,6 +462,19 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
 .review-ctas{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:3rem}
 .reviews-stats.three{grid-template-columns:repeat(3,1fr)}
 @media(max-width:600px){.reviews-stats.three{grid-template-columns:1fr}}
+.hero.hero-split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:2rem;padding-right:5rem}
+.hero.hero-split .hero-left{margin:0;max-width:none;padding-right:1rem}
+.hero-photo-wrap{position:relative;max-width:520px;width:100%;justify-self:end;animation:fadeUp .9s ease .3s both}
+.hero-photo-wrap::after{content:'';position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--gold-light);border-radius:4px;z-index:0;opacity:.6}
+.hero-photo{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:1400/1483;object-fit:cover;border-radius:4px;box-shadow:0 24px 50px rgba(30,26,22,.14)}
+.hero.hero-split .hero-desc{margin-left:0;margin-right:0}
+.hero.hero-split h1{font-size:clamp(3rem,4.3vw,4.9rem)}
+@media(max-width:900px){
+  .hero.hero-split .hero-desc{margin-inline:auto}
+  .hero.hero-split{grid-template-columns:1fr;padding-right:0;gap:0;min-height:auto}
+  .hero-photo-wrap{justify-self:center;max-width:min(26rem,86vw);margin:0 auto 3.5rem;order:2}
+  .hero-photo-wrap::after{inset:-10px 10px 10px -10px}
+}
 </style>
 </head>
 <body>
@@ -496,7 +509,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
      ═══════════════════════════════════ -->
 <div class="page active" id="page-home">
 
-  <section class="hero" style="padding-top:80px">
+  <section class="hero hero-split" style="padding-top:80px">
     <div class="hero-left">
       <div class="hero-eyebrow"><span>Relational Awareness Coaches</span></div>
       <h1>When you know better,<em>you connect better.</em></h1>
@@ -505,6 +518,9 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
         <a href="#page-booking" class="btn-primary" onclick="goBooking();return false;">Book a Free Discovery Call</a>
         <a href="#page-services" class="btn-outline" onclick="showPage('services')">Explore Our Work</a>
       </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <img class="hero-photo" src="assets/eileen-armand.jpg" width="1400" height="1483" alt="Eileen and Armand, The Lady and The Voice" fetchpriority="high">
     </div>
   </section>
 

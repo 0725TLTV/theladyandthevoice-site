@@ -75,8 +75,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .section-eyebrow{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem;flex-wrap:wrap}
 .section-eyebrow::before{content:'';width:32px;height:1px;background:var(--gold);display:block}
 .section-eyebrow span{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500}
-h2.display{font-family:var(--font-display);font-size:clamp(2.2rem,3.5vw,3.8rem);font-weight:300;line-height:1.1;color:var(--charcoal);margin-bottom:1.5rem}
-h2.display em{font-style:italic;color:var(--gold)}
+h1.display,h2.display{font-family:var(--font-display);font-size:clamp(2.2rem,3.5vw,3.8rem);font-weight:300;line-height:1.1;color:var(--charcoal);margin-bottom:1.5rem}
+h1.display em,h2.display em{font-style:italic;color:var(--gold)}
 .home-voices-title{letter-spacing:.01em;line-height:1.16}
 .home-voices-title em{margin-left:.14em}
 .lead{font-size:1rem;color:var(--brown-mid);max-width:540px;line-height:1.85;font-weight:300}
@@ -428,7 +428,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   .fade-in{opacity:1;transform:none}
   .hero-left,.what-is,.home-about,.about-hero,.about-story,.services-full,.services-hero,.booking-hero,.reviews-hero,.reviews-grid-section,.featured-review,.celebrity-section,.awards-section,.process-section,.booking-main,.mission-band,.contact-left,.contact-right,.tagline-band,.letter-section,.services-preview{padding-left:1rem;padding-right:1rem}
   .hero h1{font-size:clamp(2.45rem,12vw,3.5rem);line-height:1.08}
-  h2.display{font-size:clamp(2rem,10vw,2.8rem)}
+  h1.display,h2.display{font-size:clamp(2rem,10vw,2.8rem)}
   .lead,.hero-desc,.story-text p,.service-full-right p,.review-text,.letter-body,.contact-left p,.services-hero p,.reviews-hero p,.booking-hero p{font-size:.98rem;line-height:1.85;word-spacing:.09em}
   .section-eyebrow span,.hero-eyebrow span{letter-spacing:.14em}
   .btn-primary,.btn-outline,.nav-cta,.form-submit{width:100%;text-align:center;padding:1rem 1.2rem}
@@ -498,6 +498,13 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   .app-feature{grid-template-columns:1fr;padding:4rem 1.5rem;gap:2.5rem;text-align:left}
   .app-phone{width:min(240px,64vw)}
 }
+.booking-main>*{min-width:0}
+.booking-form input,.booking-form select,.booking-form textarea{max-width:100%;min-width:0;box-sizing:border-box}
+.booking-form input[type=date]{width:100%;-webkit-appearance:none;appearance:none;min-height:3rem}
+.form-error{color:#A3341F;font-size:.88rem;min-height:1.2em;margin:0}
+.field-invalid{border-color:#A3341F!important;box-shadow:0 0 0 2px rgba(163,52,31,.15)}
+img.celeb-photo{display:block;object-fit:cover;object-position:center;height:auto}
+@media(max-width:640px){.footer-links a{display:inline-block;padding:.6rem .4rem;font-size:.78rem}}
 </style>
 </head>
 <body>
@@ -687,7 +694,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
 <div class="page" id="page-reviews">
   <div class="reviews-hero">
     <div class="section-eyebrow" style="justify-content:center"><span>Testimonials</span></div>
-    <h2 class="display">Voices of <em>Transformation</em></h2>
+    <h1 class="display">Voices of <em>Transformation</em></h1>
     <p>Real reviews from the families, couples, students and organizations we've worked with, shared on Google.</p>
   </div>
 
@@ -737,7 +744,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
   <div class="about-hero">
     <div>
       <div class="section-eyebrow"><span>Our Story</span></div>
-      <h2 class="display">The Lady &<em>The Voice</em></h2>
+      <h1 class="display">The Lady &<em>The Voice</em></h1>
       <div class="about-big-quote">"We believe that relational growth isn't just for romantic couples. It's for anyone who wants to be seen, heard, and understood."</div>
       <p class="about-body" style="margin-bottom:1.5rem">Eileen and Armand, known as The Lady and The Voice, are Relational Awareness Coaches and an Empower Couple committed to helping individuals, couples, and communities build deeper, healthier relationships.</p>
       <a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Work With Us</a>
@@ -756,7 +763,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
     <div class="story-facts">
       <div class="fact-item"><h4>The Lady: Eileen</h4><p>Eileen, "The Lady," is an accomplished entrepreneur, author and highly sought-after wedding officiant who crafts heartfelt ceremonies that honor love, authenticity, and connection. With her warm, genuine approach, Eileen inspires others to embrace self-discovery, celebrate their relationships, and approach life with courage and purpose.</p></div>
       <div class="fact-item"><h4>The Voice: Armand</h4><p>Armand, known as "The Voice," has spent nearly 30 years as a radio personality specializing in relationship radio, most notably as the host of The Quiet Storm. Armand uses the power of music and storytelling to set the tone for intimacy and reflection, creating a space where listeners can slow down, connect with their emotions, and rediscover the beauty of romance. For countless individuals and couples, The Quiet Storm has been a soundtrack for love, healing, and meaningful conversations, reminding listeners of the role that intention and vulnerability play in building stronger relationships.</p></div>
-      <div class="fact-item"><h4>Together, An Empower Couple</h4><p>Together, Armand and Eileen combine their personal and professional experiences to help others ask the hard questions: How are we showing up in our relationships? Are we contributing to the connection- or the conflict? Their unique approach centers on Listen, Understand, and Validate (L.U.V), equipping individuals, couples, and families to cultivate stronger, healthier connections.</p><p>Beyond their work as coaches, Armand and Eileen lead their nonprofit organization, ATU Academy, (<a href="https://www.atuacademy.org" target="_blank" rel="noopener noreferrer">www.atuacademy.org</a>) which equips young men and women of color with the tools, mentorship, and confidence to succeed academically, personally, and professionally.</p><p>With a shared commitment to open communication, mutual respect, and accountability, The Lady and The Voice invite you on a journey of reflection, growth, and transformation- one that will not only strengthen your relationships but also change how you engage with the world around you.</p></div>
+      <div class="fact-item"><h4>Together, An Empower Couple</h4><p>Together, Armand and Eileen combine their personal and professional experiences to help others ask the hard questions: How are we showing up in our relationships? Are we contributing to the connection or the conflict? Their unique approach centers on Listen, Understand, and Validate (L.U.V.), equipping individuals, couples, and families to cultivate stronger, healthier connections.</p><p>Beyond their work as coaches, Armand and Eileen lead their nonprofit organization, ATU Academy, (<a href="https://www.atuacademy.org" target="_blank" rel="noopener noreferrer">www.atuacademy.org</a>) which equips young men and women of color with the tools, mentorship, and confidence to succeed academically, personally, and professionally.</p><p>With a shared commitment to open communication, mutual respect, and accountability, The Lady and The Voice invite you on a journey of reflection, growth, and transformation, one that will not only strengthen your relationships but also change how you engage with the world around you.</p></div>
     </div>
   </div>
 
@@ -781,18 +788,18 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
     <h2 class="display">A Few <em>Familiar Faces</em></h2>
     <p class="celeb-note">Some of the remarkable people we've had the privilege of connecting with along our journey.</p>
     <div class="celeb-grid">
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('https://images.squarespace-cdn.com/content/v1/67ed906636f2ec358a8e19f7/1745101995255-26TCV4PTEDBAUV25VRD8/20221228_201603.jpg')"></div><div class="celeb-name">Gladys Knight</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('https://images.squarespace-cdn.com/content/v1/67ed906636f2ec358a8e19f7/68bed0a9-5a41-4099-9d92-c6d7786c81e4/FB_IMG_1669648276403.jpg')"></div><div class="celeb-name">MC Hammer & Stephanie Burrel</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('assets/angela-yee-replacement.jpg');background-size:contain;background-repeat:no-repeat;aspect-ratio:1;background-color:#efe7db"></div><div class="celeb-name">Angela Yee</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('https://images.squarespace-cdn.com/content/v1/67ed906636f2ec358a8e19f7/715ade5e-6246-4ea0-b29a-a26c77490d0a/Screenshot_20230206_163512_Chrome.jpg')"></div><div class="celeb-name">Raphael Saadiq</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('https://images.squarespace-cdn.com/content/v1/67ed906636f2ec358a8e19f7/313084b0-8bcf-464c-bbe1-1013bf1dad37/Screenshot_20221009-160213_Instagram.jpg')"></div><div class="celeb-name">Michelle Ghee</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('assets/morris-chestnut-replacement.jpg');background-size:contain;background-repeat:no-repeat;background-color:#efe7db"></div><div class="celeb-name">Morris Chestnut</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('assets/tabias-smiley.jpg');background-size:contain;background-repeat:no-repeat;background-color:#efe7db"></div><div class="celeb-name">Tavis Smiley</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('assets/j-alphonse-nafeesha.jpg');background-size:contain;background-repeat:no-repeat;background-color:#efe7db"></div><div class="celeb-name">Actor J. Alphonse Nicholson and his wife Nafeesha</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('assets/rob-mia-bonta.jpg');background-size:contain;background-repeat:no-repeat;background-color:#efe7db"></div><div class="celeb-name">California Attorney General Rob Bonta and his wife California Assembly Member Mia Bonta</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('assets/terry-vaughn.jpg');background-size:contain;background-repeat:no-repeat;background-color:#efe7db"></div><div class="celeb-name">Terry Vaughn</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('https://images.squarespace-cdn.com/content/v1/67ed906636f2ec358a8e19f7/66a6f79c-7f7e-4b12-8549-5b394f1f8bb1/Screenshot_20250420_181623_Facebook.jpg')"></div><div class="celeb-name">Flex & Shanice</div></div>
-      <div class="celeb-card"><div class="celeb-photo" style="background-image:url('https://images.squarespace-cdn.com/content/v1/67ed906636f2ec358a8e19f7/c50a28d6-7c3a-4d17-8bae-09f93fce596a/tempImageYWuBx5.png')"></div><div class="celeb-name">Sway</div></div>
+      <div class="celeb-card"><img class="celeb-photo" src="assets/gladys-knight.jpg" alt="Eileen and Armand with Gladys Knight" loading="lazy" decoding="async"><div class="celeb-name">Gladys Knight</div></div>
+      <div class="celeb-card"><img class="celeb-photo" src="assets/mc-hammer.jpg" alt="Eileen and Armand with MC Hammer & Stephanie Burrel" loading="lazy" decoding="async"><div class="celeb-name">MC Hammer & Stephanie Burrell</div></div>
+      <div class="celeb-card"><div class="celeb-photo" role="img" aria-label="Eileen and Armand with Angela Yee" style="background-image:url('assets/angela-yee-replacement.jpg');background-size:contain;background-repeat:no-repeat;aspect-ratio:1;background-color:#efe7db"></div><div class="celeb-name">Angela Yee</div></div>
+      <div class="celeb-card"><img class="celeb-photo" src="assets/raphael-saadiq.jpg" alt="Eileen and Armand with Raphael Saadiq" loading="lazy" decoding="async"><div class="celeb-name">Raphael Saadiq</div></div>
+      <div class="celeb-card"><img class="celeb-photo" src="assets/michelle-ghee.jpg" alt="Eileen and Armand with Michelle Ghee" loading="lazy" decoding="async"><div class="celeb-name">Michelle Ghee</div></div>
+      <div class="celeb-card"><div class="celeb-photo" role="img" aria-label="Eileen and Armand with Morris Chestnut" style="background-image:url('assets/morris-chestnut-replacement.jpg');background-size:contain;background-repeat:no-repeat;background-color:#efe7db"></div><div class="celeb-name">Morris Chestnut</div></div>
+      <div class="celeb-card"><div class="celeb-photo" role="img" aria-label="Eileen and Armand with Tavis Smiley" style="background-image:url('assets/tabias-smiley.jpg');background-size:contain;background-repeat:no-repeat;background-color:#efe7db"></div><div class="celeb-name">Tavis Smiley</div></div>
+      <div class="celeb-card"><div class="celeb-photo" role="img" aria-label="Eileen and Armand with Actor J. Alphonse Nicholson and his wife Nafeesha" style="background-image:url('assets/j-alphonse-nafeesha.jpg');background-size:contain;background-repeat:no-repeat;background-color:#efe7db"></div><div class="celeb-name">Actor J. Alphonse Nicholson and his wife Nafeesha</div></div>
+      <div class="celeb-card"><div class="celeb-photo" role="img" aria-label="Eileen and Armand with California Attorney General Rob Bonta and his wife California Assembly Member Mia Bonta" style="background-image:url('assets/rob-mia-bonta.jpg');background-size:contain;background-repeat:no-repeat;background-color:#efe7db"></div><div class="celeb-name">California Attorney General Rob Bonta and his wife California Assembly Member Mia Bonta</div></div>
+      <div class="celeb-card"><div class="celeb-photo" role="img" aria-label="Eileen and Armand with Terry Vaughn" style="background-image:url('assets/terry-vaughn.jpg');background-size:contain;background-repeat:no-repeat;background-color:#efe7db"></div><div class="celeb-name">Terry Vaughn</div></div>
+      <div class="celeb-card"><img class="celeb-photo" src="assets/flex-shanice.jpg" alt="Eileen and Armand with Flex & Shanice" loading="lazy" decoding="async"><div class="celeb-name">Flex & Shanice</div></div>
+      <div class="celeb-card"><img class="celeb-photo" src="assets/sway.jpg" alt="Eileen and Armand with Sway" loading="lazy" decoding="async"><div class="celeb-name">Sway</div></div>
     </div>
   </div>
 
@@ -811,7 +818,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
 <div class="page" id="page-services">
   <div class="services-hero">
     <div class="section-eyebrow" style="justify-content:center"><span>What We Offer</span></div>
-    <h2 class="display">Our<em>Services</em></h2>
+    <h1 class="display">Our<em>Services</em></h1>
     <p>Whether you're a couple, a colleague, a parent, or a leader, we have a program built for where you are right now.</p>
   </div>
 
@@ -931,7 +938,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
 <div class="page" id="page-booking">
   <div class="booking-hero">
     <div class="section-eyebrow" style="justify-content:center"><span>Book a Session</span></div>
-    <h2 class="display">Let's <em>Connect</em> with Purpose</h2>
+    <h1 class="display">Let's <em>Connect</em> with Purpose</h1>
     <p>Schedule your session below. A free 20-minute discovery call is available for first-time clients.</p>
   </div>
 
@@ -951,11 +958,11 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
           </select>
         </div>
         <div class="form-group">
-          <label for="booking_date">Preferred Date</label>
+          <label for="booking_date">Preferred Date *</label>
           <input type="date" id="booking_date" name="preferred_date">
         </div>
         <div class="form-group">
-          <label for="booking_time">Preferred Time</label>
+          <label for="booking_time">Preferred Time (Pacific Time) *</label>
           <select id="booking_time" name="preferred_time">
             <option value="">Select a time</option>
             <option>9:00 AM</option>
@@ -968,11 +975,11 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
             <option>5:00 PM</option>
           </select>
         </div>
-        <div class="form-row"><div class="form-group"><label>First Name *</label><input type="text" id="bf_fname" name="first_name" placeholder="First name"></div><div class="form-group"><label>Last Name *</label><input type="text" id="bf_lname" name="last_name" placeholder="Last name"></div></div>
-        <div class="form-group"><label>Email Address *</label><input type="email" id="bf_email" name="email" placeholder="you@email.com"></div>
-        <div class="form-group"><label>Phone Number</label><input type="tel" id="bf_phone" name="phone" placeholder="(510) 000-0000"></div>
-        <div class="form-group"><label>Is this for you or a couple?</label><select id="bf_for" name="booking_for"><option value="me">Just me</option><option value="couple">A couple</option><option value="group">A group / organization</option></select></div>
-        <div class="form-group"><label>What are you hoping to work on?</label><textarea id="bf_notes" name="notes" placeholder="A brief description of what you'd like to focus on..."></textarea></div>
+        <div class="form-row"><div class="form-group"><label for="bf_fname">First Name *</label><input type="text" id="bf_fname" autocomplete="given-name" name="first_name" placeholder="First name"></div><div class="form-group"><label for="bf_lname">Last Name *</label><input type="text" id="bf_lname" autocomplete="family-name" name="last_name" placeholder="Last name"></div></div>
+        <div class="form-group"><label for="bf_email">Email Address *</label><input type="email" id="bf_email" autocomplete="email" name="email" placeholder="you@email.com"></div>
+        <div class="form-group"><label for="bf_phone">Phone Number</label><input type="tel" id="bf_phone" autocomplete="tel" name="phone" placeholder="(510) 000-0000"></div>
+        <div class="form-group"><label for="bf_for">Who is this for?</label><select id="bf_for" name="booking_for"><option value="me">Just me</option><option value="couple">A couple</option><option value="group">A group / organization</option></select></div>
+        <div class="form-group"><label for="bf_notes">What are you hoping to work on?</label><textarea id="bf_notes" name="notes" placeholder="A brief description of what you'd like to focus on..."></textarea></div>
         <div style="background:var(--cream);border:.5px solid var(--border);border-radius:4px;padding:1.25rem">
           <div class="section-eyebrow" style="margin-bottom:.75rem"><span>Booking Summary</span></div>
           <div style="display:flex;flex-direction:column;gap:.6rem;font-size:.9rem">
@@ -983,6 +990,7 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
             <div style="display:flex;justify-content:space-between"><span style="color:var(--brown-mid)">Email</span><span id="conf_email" style="font-weight:500">--</span></div>
           </div>
         </div>
+        <p class="form-error" id="bookingError" role="alert" aria-live="polite"></p>
         <button type="submit" class="btn-primary" onclick="finalizeBooking(event)">Send Booking Request</button>
       </form>
     </div>
@@ -1483,16 +1491,20 @@ async function finalizeBooking(event){
   if(event) event.preventDefault();
   var details=collectBookingDetails();
 
-  if(!details.fields.date||!details.fields.date.value){details.fields.date.focus();return;}
-  if(!details.fields.time||!details.fields.time.value){details.fields.time.focus();return;}
-  if(!details.nameText){
-    if(details.fields.fname) details.fields.fname.focus();
-    return;
+  var errBox=document.getElementById('bookingError');
+  function bookingFail(field,msg){
+    if(errBox) errBox.textContent=msg;
+    document.querySelectorAll('#bookingForm .field-invalid').forEach(function(el){el.classList.remove('field-invalid');});
+    if(field){field.classList.add('field-invalid');field.focus();}
   }
-  if(!details.emailText){
-    if(details.fields.email) details.fields.email.focus();
-    return;
-  }
+  if(!details.fields.date||!details.fields.date.value){bookingFail(details.fields.date,'Please choose a preferred date.');return;}
+  if(!details.fields.time||!details.fields.time.value){bookingFail(details.fields.time,'Please choose a preferred time.');return;}
+  var fnameEl=document.getElementById('bf_fname'),lnameEl=document.getElementById('bf_lname');
+  if(!fnameEl||!fnameEl.value.trim()){bookingFail(fnameEl,'Please enter your first name.');return;}
+  if(!lnameEl||!lnameEl.value.trim()){bookingFail(lnameEl,'Please enter your last name.');return;}
+  if(!details.emailText){bookingFail(details.fields.email,'Please enter your email address.');return;}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(details.emailText)){bookingFail(details.fields.email,'Please check your email address. It looks incomplete.');return;}
+  bookingFail(null,'');
 
   document.getElementById('conf_service').textContent=details.serviceText;
   document.getElementById('conf_date').textContent=details.dateText;

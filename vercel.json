@@ -1,0 +1,10 @@
+{
+  "buildCommand": "node build.js",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/booking", "destination": "/book", "permanent": true },
+    { "source": "/index", "destination": "/", "permanent": true }
+  ]
+}

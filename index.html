@@ -514,25 +514,25 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
   <div class="mobile-menu-header">
     <button type="button" class="mobile-close" aria-label="Close menu" onclick="closeMobile();return false;">&times;</button>
   </div>
-  <a href="#" data-mobile-page="home" onclick="goHome();return false;">Home</a>
-  <a href="#page-about" data-mobile-page="about">About Us</a>
-  <a href="#page-services" data-mobile-page="services">Services</a>
-  <a href="#page-reviews" data-mobile-page="reviews">Reviews</a>
+  <a href="/" data-mobile-page="home" onclick="goHome();return false;">Home</a>
+  <a href="/about" data-mobile-page="about">About Us</a>
+  <a href="/services" data-mobile-page="services">Services</a>
+  <a href="/reviews" data-mobile-page="reviews">Reviews</a>
   <a href="https://app.luvlogicallyspeaking.com/" target="_blank" rel="noopener">The L.U.V. App ↗</a>
-  <a href="#page-booking" data-mobile-page="booking">Book a Free Discovery Call</a>
+  <a href="/book" data-mobile-page="booking">Book a Free Discovery Call</a>
 </div>
 
 <!-- NAV -->
 <nav>
-  <a href="#" class="nav-logo" onclick="goHome();return false;">The <span>Lady</span> & The Voice</a>
+  <a href="/" class="nav-logo" onclick="goHome();return false;">The <span>Lady</span> & The Voice</a>
   <ul class="nav-links">
-    <li><a href="#" onclick="goHome();return false;" data-page="home">Home</a></li>
-    <li><a href="#page-about" onclick="showPage('about')" data-page="about">About Us</a></li>
-    <li><a href="#page-services" onclick="showPage('services')" data-page="services">Services</a></li>
-    <li><a href="#page-reviews" onclick="showPage('reviews')" data-page="reviews">Reviews</a></li>
+    <li><a href="/" onclick="goHome();return false;" data-page="home">Home</a></li>
+    <li><a href="/about" onclick="showPage('about')" data-page="about">About Us</a></li>
+    <li><a href="/services" onclick="showPage('services')" data-page="services">Services</a></li>
+    <li><a href="/reviews" onclick="showPage('reviews')" data-page="reviews">Reviews</a></li>
     <li><a href="https://app.luvlogicallyspeaking.com/" target="_blank" rel="noopener" class="nav-app">The App ↗</a></li>
   </ul>
-  <a href="#" class="nav-cta" onclick="goBooking();return false;">Book a Free Discovery Call</a>
+  <a href="/book" class="nav-cta" onclick="goBooking();return false;">Book a Free Discovery Call</a>
   <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" onclick="toggleMobile();return false;">&#9776;</button>
 </nav>
 
@@ -547,8 +547,8 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       <h1>When you know better,<em>you connect better.</em></h1>
       <p class="hero-desc">Eileen & Armand help individuals, couples, and communities build deeper, healthier relationships through the power of Relational Awareness. Not sure where to start? Begin with a free 20-minute call.</p>
       <div class="hero-actions">
-        <a href="#page-booking" class="btn-primary" onclick="goBooking();return false;">Book a Free Discovery Call</a>
-        <a href="#page-services" class="btn-outline" onclick="showPage('services')">Explore Our Work</a>
+        <a href="/book" class="btn-primary" onclick="goBooking();return false;">Book a Free Discovery Call</a>
+        <a href="/services" class="btn-outline" onclick="showPage('services')">Explore Our Work</a>
       </div>
     </div>
     <div class="hero-photo-wrap">
@@ -583,7 +583,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
     <div class="about-photo-wrap">
       <div class="about-photo" role="img" aria-label="Eileen and Armand laughing together in Empower Couple shirts"></div>
       <div class="about-frame"></div>
-      <a href="#page-about" class="about-awards-badge" onclick="goAwards();return false;"><div class="award-num">8+</div><div class="award-label">Awards & Recognitions</div></a>
+      <a href="/about" class="about-awards-badge" onclick="goAwards();return false;"><div class="award-num">8+</div><div class="award-label">Awards & Recognitions</div></a>
     </div>
     <div>
       <div class="section-eyebrow"><span>Your Coaches</span></div>
@@ -591,7 +591,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       <div class="about-names">The Lady and The Voice</div>
       <p class="about-body">An Empower Couple with decades of combined experience in education, media, public speaking, entertainment, nonprofit leadership, and coaching. Founders of the L.U.V. Logically Speaking® movement.</p>
       <p class="about-body"><strong>Eileen, “The Lady,”</strong> is an entrepreneur, author and sought-after wedding officiant. <strong>Armand, “The Voice,”</strong> has spent nearly 30 years on the radio specializing in relationship radio, most notably as host of <em>The Quiet Storm</em>.</p>
-      <a href="#page-about" class="btn-primary" onclick="showPage('about')">Our Full Story</a>
+      <a href="/about" class="btn-primary" onclick="showPage('about')">Our Full Story</a>
     </div>
   </div>
 
@@ -601,12 +601,12 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       <p class="lead">Relational growth is for anyone ready to communicate more clearly, love more intentionally, and connect more deeply.</p>
     </div>
     <div class="services-grid">
-      <a href="#page-services" class="service-card" onclick="showPage('services')"><div class="service-num">01</div><h3>Individual Coaching</h3><p>Understand your communication style, triggers, and relational patterns.</p></a>
-      <a href="#page-services" class="service-card" onclick="showPage('services')"><div class="service-num">02</div><h3>Couples Coaching</h3><p>Navigate communication, conflict, and connection as a team.</p></a>
-      <a href="#page-services" class="service-card" onclick="showPage('services')"><div class="service-num">03</div><h3>Group Workshops</h3><p>Interactive workshops for teams, nonprofits, and communities.</p></a>
-      <a href="#page-services" class="service-card" onclick="showPage('services')"><div class="service-num">04</div><h3>L.U.V. Logically Speaking® Experience</h3><p>The signature program: Listen, Understand, Validate.</p></a>
-      <a href="#page-services" class="service-card" onclick="showPage('services')"><div class="service-num">05</div><h3>Speaking Engagements</h3><p>Dynamic keynote speakers for every stage and event.</p></a>
-      <a href="#page-services" class="service-card" onclick="showPage('services')"><div class="service-num">06</div><h3>Community Programs</h3><p>Dedicated programs for youth, families, and communities.</p></a>
+      <a href="/services" class="service-card" onclick="showPage('services')"><div class="service-num">01</div><h3>Individual Coaching</h3><p>Understand your communication style, triggers, and relational patterns.</p></a>
+      <a href="/services" class="service-card" onclick="showPage('services')"><div class="service-num">02</div><h3>Couples Coaching</h3><p>Navigate communication, conflict, and connection as a team.</p></a>
+      <a href="/services" class="service-card" onclick="showPage('services')"><div class="service-num">03</div><h3>Group Workshops</h3><p>Interactive workshops for teams, nonprofits, and communities.</p></a>
+      <a href="/services" class="service-card" onclick="showPage('services')"><div class="service-num">04</div><h3>L.U.V. Logically Speaking® Experience</h3><p>The signature program: Listen, Understand, Validate.</p></a>
+      <a href="/services" class="service-card" onclick="showPage('services')"><div class="service-num">05</div><h3>Speaking Engagements</h3><p>Dynamic keynote speakers for every stage and event.</p></a>
+      <a href="/services" class="service-card" onclick="showPage('services')"><div class="service-num">06</div><h3>Community Programs</h3><p>Dedicated programs for youth, families, and communities.</p></a>
     </div>
   </div>
 
@@ -642,7 +642,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">The night was filled with laughter, fun and insightful ways to show our partners love as well as insight into how we show up as individuals in relationships.</p><div class="review-meta"><div class="review-avatar">A</div><div><div class="review-name">Alexis L.</div><div class="review-tag">Couples Game Night</div></div></div></div>
     </div>
     <p class="review-source"><strong>★ 5.0</strong> from 12 reviews on Google</p>
-    <div style="margin-top:1.5rem;text-align:center"><a href="#page-reviews" class="btn-outline" onclick="showPage('reviews')">Read All Reviews</a></div>
+    <div style="margin-top:1.5rem;text-align:center"><a href="/reviews" class="btn-outline" onclick="showPage('reviews')">Read All Reviews</a></div>
   </div>
 
   <div class="letter-section fade-in">
@@ -684,7 +684,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice, Relational Awareness Coaches</div>
     <div class="footer-copy">L.U.V. Logically Speaking® is a registered service mark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a></div>
+    <div class="footer-links"><a href="/" onclick="goHome();return false;">Home</a><a href="/about" onclick="showPage('about')">About</a><a href="/services" onclick="showPage('services')">Services</a><a href="/reviews" onclick="showPage('reviews')">Reviews</a></div>
   </footer>
 </div>
 
@@ -733,7 +733,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice</div>
     <div class="footer-copy">L.U.V. Logically Speaking® is a registered service mark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
+    <div class="footer-links"><a href="/" onclick="goHome();return false;">Home</a><a href="/about" onclick="showPage('about')">About</a><a href="/services" onclick="showPage('services')">Services</a><a href="/book" onclick="showPage('booking')">Book</a></div>
   </footer>
 </div>
 
@@ -747,7 +747,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       <h1 class="display">The Lady &<em>The Voice</em></h1>
       <div class="about-big-quote">"We believe that relational growth isn't just for romantic couples. It's for anyone who wants to be seen, heard, and understood."</div>
       <p class="about-body" style="margin-bottom:1.5rem">Eileen and Armand, known as The Lady and The Voice, are Relational Awareness Coaches and an Empower Couple committed to helping individuals, couples, and communities build deeper, healthier relationships.</p>
-      <a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Work With Us</a>
+      <a href="/book" class="btn-primary" onclick="showPage('booking')">Work With Us</a>
     </div>
     <div><div class="about-hero-photo" role="img" aria-label="Eileen and Armand laughing together in Empower Couple shirts"></div></div>
   </div>
@@ -758,7 +758,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       <p>With combined experience in education, media, public speaking, entertainment, nonprofit leadership, and coaching, Eileen and Armand have built a movement rooted in empathy, communication, and personal accountability.</p>
       <p>Through their signature <em>L.U.V. Logically Speaking®</em> program, they teach people how to better understand themselves and others, one conversation and one connection at a time.</p>
       <p>They've been featured alongside Grammy winners, celebrated athletes, public officials, and community leaders, yet their hearts remain firmly planted in the communities they serve across the Bay Area and beyond.</p>
-      <a href="#page-services" class="btn-outline" style="margin-top:.5rem" onclick="showPage('services')">See Our Services</a>
+      <a href="/services" class="btn-outline" style="margin-top:.5rem" onclick="showPage('services')">See Our Services</a>
     </div>
     <div class="story-facts">
       <div class="fact-item"><h4>The Lady: Eileen</h4><p>Eileen, "The Lady," is an accomplished entrepreneur, author and highly sought-after wedding officiant who crafts heartfelt ceremonies that honor love, authenticity, and connection. With her warm, genuine approach, Eileen inspires others to embrace self-discovery, celebrate their relationships, and approach life with courage and purpose.</p></div>
@@ -808,7 +808,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice</div>
     <div class="footer-copy">L.U.V. Logically Speaking® is a registered service mark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
+    <div class="footer-links"><a href="/" onclick="goHome();return false;">Home</a><a href="/services" onclick="showPage('services')">Services</a><a href="/reviews" onclick="showPage('reviews')">Reviews</a><a href="/book" onclick="showPage('booking')">Book</a></div>
   </footer>
 </div>
 
@@ -828,7 +828,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <div class="section-eyebrow"><span style="color:var(--gold)">Signature Program</span></div>
         <h2>L.U.V.<em>Logically Speaking®</em></h2>
         <p>Our flagship program built on three transformative pillars: Listen, Understand, Validate. Available as workshops, retreats, and ongoing group series for individuals, couples, and organizations.</p>
-        <a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Book This Program</a>
+        <a href="/book" class="btn-primary" onclick="showPage('booking')">Book This Program</a>
         <div class="luv-steps" style="margin-top:2rem">
           <div class="luv-step"><div class="luv-step-letter">L</div><div class="luv-step-text"><h4>Listen</h4><p>Stop waiting for your turn to speak. Learn to truly hear what's being said, and what isn't.</p></div></div>
           <div class="luv-step"><div class="luv-step-letter">U</div><div class="luv-step-text"><h4>Understand</h4><p>Move from assumptions to comprehension. See the world through someone else's relational lens.</p></div></div>
@@ -855,7 +855,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <p>One-on-one sessions to help you understand your personal communication style, triggers, and relational patterns. Discover how your personality type impacts every relationship in your life, and learn to show up with greater intention and clarity.</p>
         <p>Ideal for professionals navigating workplace dynamics, individuals rebuilding after loss or conflict, or anyone ready to deepen their self-awareness.</p>
         <div class="service-includes"><h4>What's Included</h4><ul><li>Personality & communication style assessment</li><li>4 or 8 private coaching sessions (60 min each)</li><li>Personalized relational awareness action plan</li><li>Email support between sessions</li><li>Access to the L.U.V. Logically Speaking® workbook</li></ul></div>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Packages available</div><a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Book Now</a></div>
+        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Packages available</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Book Now</a></div>
       </div>
     </div>
 
@@ -865,7 +865,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <h3>Couples Coaching</h3>
         <p>Navigate communication, conflict, and connection together. Learn the tools to move from confusion to deeper understanding, and from reaction to intentional response. Whether you're rebuilding trust or deepening an already strong bond, this program meets you where you are.</p>
         <div class="service-includes"><h4>What's Included</h4><ul><li>Joint & individual personality assessments</li><li>6 or 12 couples sessions (75 min each)</li><li>Conflict resolution and communication tools</li><li>Chemistry, Compatibility & Connection framework</li><li>Optional check-in sessions between milestones</li></ul></div>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Monthly packages available</div><a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Book Now</a></div>
+        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Monthly packages available</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Book Now</a></div>
       </div>
     </div>
 
@@ -875,7 +875,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <h3>Group Workshops</h3>
         <p>Interactive Relational Awareness workshops for corporate teams, nonprofits, faith communities, and youth organizations. Practical, powerful, and engaging, designed to shift the culture of how a group communicates and connects.</p>
         <div class="service-includes"><h4>Workshop Formats</h4><ul><li>Half-day workshop (3–4 hours)</li><li>Full-day intensive (6–8 hours)</li><li>Multi-session series (4–6 weeks)</li><li>Virtual and in-person options available</li><li>Custom curriculum for your organization's needs</li></ul></div>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Based on group size & format</div><a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Request a Quote</a></div>
+        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Based on group size & format</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Request a Quote</a></div>
       </div>
     </div>
 
@@ -886,7 +886,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <p>The flagship Relational Awareness program, a transformative experience built around three foundational pillars: Listen, Understand, and Validate. Available as workshops, weekend retreats, and ongoing 6-week group series.</p>
         <div class="service-includes"><h4>Program Highlights</h4><ul><li>Compatibility type & communication style profiles</li><li>The L.U.V. relational awareness framework</li><li>Live practice sessions with real-world scenarios</li></ul></div>
         <p class="app-tie">Keep practicing between sessions with the <a href="https://app.luvlogicallyspeaking.com/" target="_blank" rel="noopener">L.U.V. Logically Speaking® app</a>. It's free to try.</p>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Retreats & series pricing varies</div><a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Learn More</a></div>
+        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Retreats & series pricing varies</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Learn More</a></div>
       </div>
     </div>
 
@@ -896,7 +896,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <h3>Speaking Services</h3>
         <p>Eileen and Armand are dynamic keynote speakers and emcees who bring energy, authenticity, and actionable insight to every stage. From corporate conferences to community galas, they captivate and inspire audiences of every size.</p>
         <div class="service-includes"><h4>Available For</h4><ul><li>Keynote presentations (30–90 min)</li><li>Conference panels and fireside chats</li><li>Corporate events and leadership summits</li><li>Community galas and award ceremonies</li><li>Youth programs and school events</li></ul></div>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Inquire Now</a></div>
+        <div class="service-price"><div class="price-tag">Contact for Pricing</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Inquire Now</a></div>
       </div>
     </div>
 
@@ -906,7 +906,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
         <h3>Community Programs</h3>
         <p>Dedicated programs for youth, families, and underserved communities. Because healthy relationships are for everyone, everywhere, and Relational Awareness shouldn't be a luxury reserved for the few.</p>
         <div class="service-includes"><h4>Focus Areas</h4><ul><li>Youth relationship education (ages 13–24)</li><li>Family dynamics and parenting communication</li><li>Reentry and transitional support programs</li><li>Faith community relationship workshops</li><li>Nonprofit and social service partner programs</li></ul></div>
-        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Nonprofit partnerships welcome</div><a href="#page-booking" class="btn-primary" onclick="showPage('booking')">Partner With Us</a></div>
+        <div class="service-price"><div class="price-tag">Contact for Pricing</div><div class="price-note">Nonprofit partnerships welcome</div><a href="/book" class="btn-primary" onclick="showPage('booking')">Partner With Us</a></div>
       </div>
     </div>
   </div>
@@ -928,7 +928,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice</div>
     <div class="footer-copy">L.U.V. Logically Speaking® is a registered service mark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a><a href="#page-booking" onclick="showPage('booking')">Book</a></div>
+    <div class="footer-links"><a href="/" onclick="goHome();return false;">Home</a><a href="/about" onclick="showPage('about')">About</a><a href="/reviews" onclick="showPage('reviews')">Reviews</a><a href="/book" onclick="showPage('booking')">Book</a></div>
   </footer>
 </div>
 
@@ -1015,14 +1015,14 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       <p style="font-style:italic;color:var(--gold);font-family:var(--font-display);font-size:1.1rem">Eileen & Armand</p>
       <p style="font-size:.85rem;color:var(--brown-mid)">Need to reach us sooner? Email us a copy of your request:</p>
       <a href="#" id="emailBookingLink" class="btn-primary" style="margin-top:.25rem">Email Booking Summary</a>
-      <a href="#" class="btn-primary" data-close-success="true" onclick="goHome();return false;" style="margin-top:.5rem">Back to Home</a>
+      <a href="/" class="btn-primary" data-close-success="true" onclick="goHome();return false;" style="margin-top:.5rem">Back to Home</a>
     </div>
   </div>
 
   <footer>
     <div class="footer-logo">The <em>Lady</em> & The Voice</div>
     <div class="footer-copy">L.U.V. Logically Speaking® is a registered service mark of The Lady and The Voice, LLC. All rights reserved.</div>
-    <div class="footer-links"><a href="#" onclick="goHome();return false;">Home</a><a href="#page-about" onclick="showPage('about')">About</a><a href="#page-services" onclick="showPage('services')">Services</a><a href="#page-reviews" onclick="showPage('reviews')">Reviews</a></div>
+    <div class="footer-links"><a href="/" onclick="goHome();return false;">Home</a><a href="/about" onclick="showPage('about')">About</a><a href="/services" onclick="showPage('services')">Services</a><a href="/reviews" onclick="showPage('reviews')">Reviews</a></div>
   </footer>
 </div>
 
@@ -1038,25 +1038,45 @@ function showPage(name){
   document.querySelectorAll('.nav-links a').forEach(function(a){
     a.classList.toggle('active-link', a.dataset.page===name);
   });
+  if(PAGE_TITLES && PAGE_TITLES[name]) document.title=PAGE_TITLES[name];
   window.scrollTo({top:0,behavior:'auto'});
   observeFadeIns();
   if(name==='reviews') renderReviews('all');
   if(name==='booking') initCalendar();
 }
+var PAGE_PATHS={home:'/',about:'/about',services:'/services',reviews:'/reviews',booking:'/book'};
+var PAGE_TITLES={
+  home:'The Lady & The Voice | Relational Awareness Coaches',
+  about:'About Eileen & Armand | The Lady & The Voice',
+  services:'Coaching & Workshops | The Lady & The Voice',
+  reviews:'Reviews | The Lady & The Voice',
+  booking:'Book a Free Discovery Call | The Lady & The Voice'
+};
+function pageFromPath(path){
+  path=(path||'/').replace(/\.html$/,'').replace(/\/+$/,'')||'/';
+  if(path==='/index') path='/';
+  for(var k in PAGE_PATHS){ if(PAGE_PATHS[k]===path) return k; }
+  return null;
+}
+function pageFromHref(href){
+  if(!href) return null;
+  if(href.indexOf('#page-')===0) return href.replace('#page-','');
+  if(href.charAt(0)!=='/'||href.charAt(1)==='/') return null;
+  return pageFromPath(href.split('#')[0].split('?')[0]);
+}
 function updatePageHistory(name){
+  name=name||'home';
   try{
     if(window.location.protocol==='file:'){
-      window.location.hash=name && name!=='home' ? 'page-'+name : '';
+      window.location.hash=name!=='home' ? 'page-'+name : '';
       return;
     }
-    if(window.history && window.history.replaceState){
-      var nextUrl=window.location.pathname+window.location.search+(name && name!=='home' ? '#page-'+name : '');
-      window.history.replaceState(null,'',nextUrl);
-    } else {
-      window.location.hash=name && name!=='home' ? 'page-'+name : '';
+    var nextUrl=(PAGE_PATHS[name]||'/')+window.location.search;
+    if(window.location.pathname+window.location.search!==nextUrl || window.location.hash){
+      window.history.pushState({page:name},'',nextUrl);
     }
   } catch(err){
-    window.location.hash=name && name!=='home' ? 'page-'+name : '';
+    window.location.hash=name!=='home' ? 'page-'+name : '';
   }
 }
 function routeToPage(name){
@@ -1067,11 +1087,16 @@ function routeToPage(name){
 function syncPageFromHash(){
   var hash=(window.location.hash||'').replace('#page-','');
   if(!hash){
-    showPage('home');
+    showPage(pageFromPath(window.location.pathname)||'home');
     return;
   }
   var page=document.getElementById('page-'+hash);
-  if(page) showPage(hash);
+  if(page){
+    showPage(hash);
+    if(window.location.protocol!=='file:'){
+      try{ window.history.replaceState({page:hash},'',(PAGE_PATHS[hash]||'/')+window.location.search); }catch(err){}
+    }
+  }
 }
 function goHome(){
   routeToPage('home');
@@ -1115,11 +1140,11 @@ function closeMobile(){
   }
 }
 document.addEventListener('DOMContentLoaded',function(){
-  document.querySelectorAll('a[href^="#page-"]').forEach(function(link){
+  document.querySelectorAll('a[href]').forEach(function(link){
+    var page=pageFromHref(link.getAttribute('href'));
+    if(!page || link.hasAttribute('onclick') || link.hasAttribute('data-mobile-page')) return;
     link.addEventListener('click',function(e){
-      var href=this.getAttribute('href')||'';
-      var page=href.replace('#page-','');
-      if(!page) return;
+      if(e.metaKey||e.ctrlKey||e.shiftKey||e.button===1) return;
       e.preventDefault();
       routeToPage(page);
     });
@@ -1186,11 +1211,19 @@ document.addEventListener('DOMContentLoaded',function(){
   var initialHash=(window.location.hash||'').replace('#page-','');
   if(initialHash && document.getElementById('page-'+initialHash)){
     showPage(initialHash);
+    if(window.location.protocol!=='file:'){
+      try{ window.history.replaceState({page:initialHash},'',(PAGE_PATHS[initialHash]||'/')+window.location.search); }catch(err){}
+    }
   } else {
-    showPage('home');
+    showPage(pageFromPath(window.location.pathname)||'home');
   }
 });
 window.addEventListener('hashchange',syncPageFromHash);
+window.addEventListener('popstate',function(){
+  var hash=(window.location.hash||'').replace('#page-','');
+  if(hash && document.getElementById('page-'+hash)){ showPage(hash); return; }
+  showPage(pageFromPath(window.location.pathname)||'home');
+});
 function handleInlineActionFallback(e){
   if(e.defaultPrevented) return;
   var el=e.target.closest('[onclick]');
@@ -1245,11 +1278,11 @@ document.addEventListener('touchend',function(e){
     return;
   }
 
-  var pageLink=e.target.closest('a[href^="#page-"]');
-  if(pageLink){
+  var pageLink=e.target.closest('a[href]');
+  var linkPage=pageLink?pageFromHref(pageLink.getAttribute('href')):null;
+  if(linkPage){
     if(e.cancelable) e.preventDefault();
-    var pageHref=pageLink.getAttribute('href')||'';
-    routeToPage(pageHref.replace('#page-',''));
+    routeToPage(linkPage);
     return;
   }
 

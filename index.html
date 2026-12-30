@@ -368,6 +368,23 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
 @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
 .hero-left>*{opacity:0;animation:fadeUp .8s ease forwards}
 .hero-eyebrow{animation-delay:.1s}.hero h1{animation-delay:.25s}.hero-desc{animation-delay:.4s}.hero-actions{animation-delay:.55s}
+/* Moments of L.U.V. reel */
+.moments{background:var(--charcoal);padding:6rem 5rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:4.5rem;align-items:center;overflow:hidden}
+.moments .section-eyebrow span{color:var(--gold)}
+.moments h2{font-family:var(--font-display);font-size:clamp(2.2rem,3.5vw,3.6rem);font-weight:300;line-height:1.1;color:var(--warm-white);margin-bottom:1.5rem}
+.moments h2 em{color:var(--gold-light);font-style:italic}
+.moments-copy p{font-size:.95rem;line-height:1.8;color:var(--brown-light);font-weight:300;margin-bottom:2rem;max-width:30rem}
+.moments-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2.25rem;padding:0;list-style:none}
+.moments-tags li{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);border:.5px solid rgba(184,146,74,.45);border-radius:999px;padding:.45rem .9rem}
+.moments-frame{position:relative}
+.moments-frame::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:.5px solid var(--gold);border-radius:4px;pointer-events:none}
+.moments-video{position:relative;border-radius:4px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);aspect-ratio:1742/1080;background:#000}
+.moments-video video{display:block;width:100%;height:100%;object-fit:cover}
+.moments-video::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,26,22,0) 60%,rgba(30,26,22,.45));pointer-events:none}
+.moments-toggle{position:absolute;right:1rem;bottom:1rem;z-index:2;width:44px;height:44px;border-radius:50%;border:.5px solid rgba(253,250,245,.6);background:rgba(30,26,22,.55);color:var(--warm-white);font-size:.95rem;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.moments-toggle:hover{background:var(--gold);border-color:var(--gold)}
+.moments-caption{margin-top:1.25rem;font-family:var(--font-display);font-style:italic;font-size:1.05rem;color:var(--gold-light);text-align:right}
+@media(max-width:900px){.moments{grid-template-columns:1fr;gap:3rem;padding:4.5rem 1.5rem}.moments-copy{text-align:center}.moments-copy p{margin-left:auto;margin-right:auto}.moments-tags{justify-content:center}.moments .section-eyebrow{justify-content:center}.moments-frame::before{inset:-10px 10px 10px -10px}.moments-caption{text-align:center}}
 .fade-in{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
 .fade-in.visible{opacity:1;transform:none}
 
@@ -639,6 +656,24 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
     </div>
     <div class="app-phone-wrap">
       <div class="app-phone"><img src="assets/luv-app.jpg" width="390" height="844" alt="The L.U.V. Logically Speaking app welcome screen: What does this moment need from me?" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- MOMENTS OF L.U.V. -->
+  <section class="moments fade-in" aria-labelledby="moments-title">
+    <div class="moments-copy">
+      <div class="section-eyebrow"><span>Moments of L.U.V.</span></div>
+      <h2 id="moments-title">Real people.<br><em>Real connection.</em></h2>
+      <p>Couples nights, family sessions, campus workshops, retreats and stages across the Bay Area. Here's a look at the rooms we've been in, and the people who made them unforgettable.</p>
+      <ul class="moments-tags"><li>Couples</li><li>Families</li><li>Students</li><li>Retreats</li><li>Live Events</li></ul>
+      <a href="/book" class="btn-primary" onclick="showPage('booking')">Book a Free Discovery Call</a>
+    </div>
+    <div class="moments-frame">
+      <div class="moments-video">
+        <video id="moments-reel" muted loop playsinline preload="none" poster="assets/moments-poster.jpg" aria-label="A reel of photos from L.U.V. Logically Speaking sessions, workshops and events with Eileen and Armand"></video>
+        <button type="button" class="moments-toggle" id="moments-toggle" aria-label="Pause video">❚❚</button>
+      </div>
+      <div class="moments-caption">When you know better, you connect better.</div>
     </div>
   </section>
 
@@ -1609,6 +1644,23 @@ async function finalizeBooking(event){
       : 'The booking request could not be sent right now. Please try again.');
   }
 }
+
+/* Moments reel: load when visible, pause off-screen, respect reduced motion */
+(function(){
+  var v=document.getElementById('moments-reel'), b=document.getElementById('moments-toggle');
+  if(!v||!b) return;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var userPaused=reduce, loaded=false;
+  function load(){ if(loaded) return; loaded=true; v.src=(window.innerWidth<800?'assets/moments-720.mp4':'assets/moments.mp4'); }
+  function setBtn(){ var p=v.paused; b.textContent=p?'▶':'❚❚'; b.setAttribute('aria-label',p?'Play video':'Pause video'); }
+  function play(){ load(); var r=v.play(); if(r&&r.catch) r.catch(function(){ setBtn(); }); }
+  v.addEventListener('play',setBtn); v.addEventListener('pause',setBtn);
+  b.addEventListener('click',function(){ if(v.paused){ userPaused=false; play(); } else { userPaused=true; v.pause(); } });
+  setBtn(); if(reduce){ b.textContent='▶'; b.setAttribute('aria-label','Play video'); }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ if(!userPaused) play(); } else if(!v.paused){ v.pause(); } }); },{threshold:.35}).observe(v);
+  } else if(!userPaused){ play(); }
+})();
 </script>
 </body>
 </html>

@@ -670,7 +670,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
     </div>
     <div class="moments-frame">
       <div class="moments-video">
-        <video id="moments-reel" muted loop playsinline preload="none" poster="assets/moments-poster.jpg" aria-label="A reel of photos from L.U.V. Logically Speaking sessions, workshops and events with Eileen and Armand"></video>
+        <video id="moments-reel" muted autoplay loop playsinline preload="auto" poster="assets/moments-poster.jpg" aria-label="A reel of photos from L.U.V. Logically Speaking sessions, workshops and events with Eileen and Armand"></video>
         <button type="button" class="moments-toggle" id="moments-toggle" aria-label="Pause video">❚❚</button>
       </div>
       <div class="moments-caption">When you know better, you connect better.</div>
@@ -1645,21 +1645,22 @@ async function finalizeBooking(event){
   }
 }
 
-/* Moments reel: load when visible, pause off-screen, respect reduced motion */
+/* Moments reel: starts on its own as soon as the page opens, muted, and loops */
 (function(){
   var v=document.getElementById('moments-reel'), b=document.getElementById('moments-toggle');
   if(!v||!b) return;
-  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var userPaused=reduce, loaded=false;
-  function load(){ if(loaded) return; loaded=true; v.src=(window.innerWidth<800?'assets/moments-720.mp4?v=2':'assets/moments.mp4?v=2'); }
+  v.muted=true; v.defaultMuted=true; v.setAttribute('muted',''); v.autoplay=true; v.loop=true;
+  v.src=(window.innerWidth<800?'assets/moments-720.mp4?v=2':'assets/moments.mp4?v=2');
   function setBtn(){ var p=v.paused; b.textContent=p?'▶':'❚❚'; b.setAttribute('aria-label',p?'Play video':'Pause video'); }
-  function play(){ load(); var r=v.play(); if(r&&r.catch) r.catch(function(){ setBtn(); }); }
+  function play(){ var r=v.play(); if(r&&r.catch) r.catch(function(){ setBtn(); }); }
   v.addEventListener('play',setBtn); v.addEventListener('pause',setBtn);
-  b.addEventListener('click',function(){ if(v.paused){ userPaused=false; play(); } else { userPaused=true; v.pause(); } });
-  setBtn(); if(reduce){ b.textContent='▶'; b.setAttribute('aria-label','Play video'); }
-  if('IntersectionObserver' in window){
-    new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ if(!userPaused) play(); } else if(!v.paused){ v.pause(); } }); },{threshold:.35}).observe(v);
-  } else if(!userPaused){ play(); }
+  v.addEventListener('ended',function(){ v.currentTime=0; play(); });
+  b.addEventListener('click',function(){ if(v.paused){ play(); } else { v.pause(); } });
+  setBtn(); play();
+  /* if the browser held it back, start on the visitor's first tap, click or scroll */
+  function kick(){ if(v.paused && b.getAttribute('data-user')!=='1') play(); }
+  ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){ window.addEventListener(e,kick,{once:true,passive:true}); });
+  b.addEventListener('click',function(){ b.setAttribute('data-user', v.paused?'1':'0'); });
 })();
 </script>
 </body>

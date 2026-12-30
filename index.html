@@ -375,7 +375,9 @@ footer{background:#16120E;padding:3rem 5rem;display:flex;justify-content:space-b
 .moments h2 em{color:var(--gold-light);font-style:italic}
 .moments-copy p{font-size:.95rem;line-height:1.8;color:var(--brown-light);font-weight:300;margin-bottom:2rem;max-width:30rem}
 .moments-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2.25rem;padding:0;list-style:none}
-.moments-tags li{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);border:.5px solid rgba(184,146,74,.45);border-radius:999px;padding:.45rem .9rem}
+.moments-tags li a{display:inline-block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);border:.5px solid rgba(184,146,74,.45);border-radius:999px;padding:.45rem .9rem;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.moments-tags li a:hover,.moments-tags li a:focus-visible{background:var(--gold);border-color:var(--gold);color:var(--charcoal)}
+.service-full-card{scroll-margin-top:110px}
 .moments-frame{position:relative}
 .moments-frame::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:.5px solid var(--gold);border-radius:4px;pointer-events:none}
 .moments-video{position:relative;border-radius:4px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);aspect-ratio:1742/1080;background:#000}
@@ -665,7 +667,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       <div class="section-eyebrow"><span>Moments of L.U.V.</span></div>
       <h2 id="moments-title">Real people.<br><em>Real connection.</em></h2>
       <p>Couples nights, family sessions, campus workshops, retreats and stages across the country. Here's a look at the rooms we've been in, and the people who made them unforgettable.</p>
-      <ul class="moments-tags"><li>Couples</li><li>Families</li><li>Students</li><li>Retreats</li><li>Live Events</li></ul>
+      <ul class="moments-tags"><li><a href="/services" onclick="goService('svc-couples');return false;">Couples</a></li><li><a href="/services" onclick="goService('svc-community');return false;">Families</a></li><li><a href="/services" onclick="goService('svc-workshops');return false;">Students</a></li><li><a href="/services" onclick="goService('svc-luv');return false;">Retreats</a></li><li><a href="/services" onclick="goService('svc-speaking');return false;">Live Events</a></li></ul>
       <a href="/book" class="btn-primary" onclick="showPage('booking')">Book a Free Discovery Call</a>
     </div>
     <div class="moments-frame">
@@ -904,7 +906,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
     <div class="section-eyebrow"><span>All Services</span></div>
     <h2 class="display" style="margin-bottom:3rem">Choose Your <em>Path</em></h2>
 
-    <div class="service-full-card">
+    <div class="service-full-card" id="svc-individual">
       <div class="service-full-left"><div class="service-full-num">01</div><div class="service-full-tag">1-on-1</div></div>
       <div class="service-full-right">
         <h3>Individual Coaching</h3>
@@ -915,7 +917,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       </div>
     </div>
 
-    <div class="service-full-card">
+    <div class="service-full-card" id="svc-couples">
       <div class="service-full-left"><div class="service-full-num">02</div><div class="service-full-tag">Couples</div></div>
       <div class="service-full-right">
         <h3>Couples Coaching</h3>
@@ -925,7 +927,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       </div>
     </div>
 
-    <div class="service-full-card">
+    <div class="service-full-card" id="svc-workshops">
       <div class="service-full-left"><div class="service-full-num">03</div><div class="service-full-tag">Groups</div></div>
       <div class="service-full-right">
         <h3>Group Workshops</h3>
@@ -935,7 +937,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       </div>
     </div>
 
-    <div class="service-full-card">
+    <div class="service-full-card" id="svc-luv">
       <div class="service-full-left"><div class="service-full-num">04</div><div class="service-full-tag">Signature</div></div>
       <div class="service-full-right">
         <h3>L.U.V. Logically Speaking® Experience</h3>
@@ -946,7 +948,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       </div>
     </div>
 
-    <div class="service-full-card">
+    <div class="service-full-card" id="svc-speaking">
       <div class="service-full-left"><div class="service-full-num">05</div><div class="service-full-tag">Speaking</div></div>
       <div class="service-full-right">
         <h3>Speaking Services</h3>
@@ -956,7 +958,7 @@ img.celeb-photo{display:block;object-fit:cover;object-position:center;height:aut
       </div>
     </div>
 
-    <div class="service-full-card">
+    <div class="service-full-card" id="svc-community">
       <div class="service-full-left"><div class="service-full-num">06</div><div class="service-full-tag">Community</div></div>
       <div class="service-full-right">
         <h3>Community Programs</h3>
@@ -1160,6 +1162,13 @@ function goHome(){
 }
 function goBooking(){
   routeToPage('booking');
+}
+function goService(id){
+  routeToPage('services');
+  setTimeout(function(){
+    var t=document.getElementById(id);
+    if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+  },80);
 }
 function goAwards(){
   routeToPage('about');

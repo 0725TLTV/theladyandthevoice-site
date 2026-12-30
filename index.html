@@ -1651,7 +1651,7 @@ async function finalizeBooking(event){
   if(!v||!b) return;
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var userPaused=reduce, loaded=false;
-  function load(){ if(loaded) return; loaded=true; v.src=(window.innerWidth<800?'assets/moments-720.mp4':'assets/moments.mp4'); }
+  function load(){ if(loaded) return; loaded=true; v.src=(window.innerWidth<800?'assets/moments-720.mp4?v=2':'assets/moments.mp4?v=2'); }
   function setBtn(){ var p=v.paused; b.textContent=p?'▶':'❚❚'; b.setAttribute('aria-label',p?'Play video':'Pause video'); }
   function play(){ load(); var r=v.play(); if(r&&r.catch) r.catch(function(){ setBtn(); }); }
   v.addEventListener('play',setBtn); v.addEventListener('pause',setBtn);
